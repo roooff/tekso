@@ -1,14 +1,14 @@
-# TEKSO End User License Agreement (beta)
+# TEKSO End User License Agreement (preview)
 
-Version: beta-2. Effective date: 1 December 2026. It replaces the earlier beta text.
+Version: preview-3. Effective date: the release date of TEKSO 0.9.5, the first version that contains it. It replaces version beta-2.
 
-[Български текст](#лицензионно-споразумение-за-краен-потребител-на-tekso-бета) · Which text prevails: section 19.
+[Български текст](#лицензионно-споразумение-за-краен-потребител-на-tekso-preview) · Which text prevails: section 19.
 
 ## 1. Who we are and what this agreement covers
 
 1.1. The licensor is Raffy Nikoghosyan, a natural person, Varna, Bulgaria, hello@tekso.app ("we", "us"). "You" is the person or organization that installs or uses TEKSO.
 
-1.2. "TEKSO" means the TEKSO desktop app for macOS and Windows, the TEKSO MCP server (`tekso-mcp`), the TEKSO packages for Claude Desktop (`.mcpb`) and their documentation, in every version we publish as a free beta, together with updates to these versions.
+1.2. "TEKSO" means the TEKSO desktop app for macOS and Windows, the TEKSO MCP server (`tekso-mcp`), the TEKSO packages for Claude Desktop (`.mcpb`) and their documentation, in every version we publish as a free preview, including the versions we published earlier as a free beta (together, "preview versions"), together with updates to these versions.
 
 1.3. You are a "consumer" if you use TEKSO for purposes outside your trade, business, craft or profession. Some sections give consumers more protection. Nothing in this agreement takes away rights that the law gives you and that cannot be excluded by contract.
 
@@ -30,13 +30,13 @@ Version: beta-2. Effective date: 1 December 2026. It replaces the earlier beta t
 
 3.4. All rights not expressly granted remain with us. The name TEKSO and its logo are not licensed to you, except to refer to TEKSO truthfully.
 
-## 4. Free beta, end of the free period and paid versions
+## 4. Preview, end of the free period and paid versions
 
-4.1. **Beta.** TEKSO is a pre-release product. It may contain errors, and features may change or be removed in later versions. Keep backups of your important files.
+4.1. **Preview.** TEKSO is a pre-release product. It may contain errors, and features may change or be removed in later versions. Keep backups of your important files.
 
-4.2. **Free.** Beta versions are free of charge. We will not ask for payment for a beta version, now or later. TEKSO does not ask for payment details.
+4.2. **No charge.** Preview versions are free of charge. We will not ask for payment for a preview version, now or later. TEKSO does not ask for payment details.
 
-4.3. **No fixed end date.** The free beta has no fixed end date. The "end of the free period" means the date after which we stop publishing new free beta versions. We will announce it at least 60 days in advance.
+4.3. **End of the free period.** The "end of the free period" means the date after which we stop publishing new free preview versions. We will announce it at least 60 days in advance. A paid version may be offered before that date, as set out in 4.6. The changes to this section compared with version beta-2 take effect 30 days after the release date of TEKSO 0.9.5. Until then, the free period has no fixed end date and the previous sentence does not apply.
 
 4.4. **Paid versions.** We may later offer paid versions of TEKSO. No price has been set. Any price mentioned on the website or in documentation before the announcement in section 4.6 is an estimate, not an offer and not a promise.
 
@@ -44,9 +44,9 @@ Version: beta-2. Effective date: 1 December 2026. It replaces the earlier beta t
 
 4.6. **Announcements.** We will announce the price and main terms of a paid version at least 30 days before it can be bought. We announce the end of the free period, the price and changes to this agreement in the release notes in the public TEKSO repository on GitHub and on tekso.app, and, from the version that contains the change, in the app.
 
-4.7. **The versions you already have.** A beta version you installed stays free. It contains no time limit and does not stop working because the free period ends or because a paid version appears. You may keep using it under this agreement. We do not promise that it will keep working with future versions of your operating system or that it will receive fixes.
+4.7. **The versions you already have.** A preview version you installed stays free. It contains no time limit and does not stop working because the free period ends or because a paid version appears. You may keep using it under this agreement. We do not promise that it will keep working with future versions of your operating system or that it will receive fixes.
 
-4.8. **Earlier versions.** After the free period ends, the last free beta version stays available for download on the releases page of the public TEKSO repository, as far as this is technically possible for us.
+4.8. **Earlier versions.** After the free period ends, the last free preview version stays available for download on the releases page of the public TEKSO repository, as far as this is technically possible for us.
 
 ## 5. What you may not do
 
@@ -101,7 +101,7 @@ TEKSO lets you sign PDF files with a qualified electronic signature on a smart c
 
 ## 11. Updates, support and security
 
-11.1. We may publish new versions with fixes, security fixes and changed features. During the beta we are not obliged to publish updates, to support older versions or to provide support. If you do not install an update, you may be left without the fixes it contains.
+11.1. We may publish new versions with fixes, security fixes and changed features. During the preview we are not obliged to publish updates, to support older versions or to provide support. If you do not install an update, you may be left without the fixes it contains.
 
 11.2. An update is installed only when you choose to install it, as described in section 8.2, or when you install a new version yourself.
 
@@ -111,9 +111,9 @@ TEKSO lets you sign PDF files with a qualified electronic signature on a smart c
 
 If you send us ideas or remarks about TEKSO, you allow us to use them freely and without obligation to you. This does not give us any right to your documents. Do not send confidential information.
 
-## 13. No warranty for the free beta
+## 13. No warranty for the preview
 
-13.1. The free beta is provided "as is" and "as available", without payment. To the fullest extent the law allows, we give no warranties, express or implied, including that TEKSO is free of errors, fit for a particular purpose or compatible with other software and file formats.
+13.1. The preview is provided "as is" and "as available", without payment. To the fullest extent the law allows, we give no warranties, express or implied, including that TEKSO is free of errors, fit for a particular purpose or compatible with other software and file formats.
 
 13.2. Section 13.1 does not limit warranties or rights that the law gives you and that cannot be excluded, in particular as a consumer. For a paid version, the statutory rights for conformity apply.
 
@@ -142,7 +142,7 @@ d) in a way that would reduce your mandatory rights as a consumer.
 
 16.2. A change that is to your disadvantage takes effect no earlier than 30 days after we announce it, unless the law requires it sooner.
 
-16.3. A change applies to versions published after it takes effect. For a version you already have, the terms you accepted for it continue to apply, unless you accept the new terms, for example by choosing **I agree** when the app shows them, or the change is required by law. A change never makes an installed beta version paid.
+16.3. A change applies to versions published after it takes effect. For a version you already have, the terms you accepted for it continue to apply, unless you accept the new terms, for example by choosing **I agree** when the app shows them, or the change is required by law. A change never makes an installed preview version paid.
 
 16.4. If a new version comes with changed terms, the app shows them on its next start and asks you to accept them. If you do not accept them, you can quit and install an earlier version from the releases page.
 
@@ -157,7 +157,7 @@ d) in a way that would reduce your mandatory rights as a consumer.
 ## 18. General
 
 a) If a provision of this agreement is invalid or cannot be applied to you, the other provisions remain in force.
-b) This agreement, together with the open-source licenses in section 6, is the entire agreement between you and us about the free beta of TEKSO.
+b) This agreement, together with the open-source licenses in section 6, is the entire agreement between you and us about the preview versions of TEKSO.
 c) We may transfer this agreement to a successor that continues TEKSO, for example a company that takes it over, if your rights under it are not reduced. You may not transfer your rights without our consent.
 d) If we do not enforce a right, we do not waive it.
 
@@ -171,17 +171,17 @@ hello@tekso.app. Security problems: security@tekso.app.
 
 ---
 
-# Лицензионно споразумение за краен потребител на TEKSO (бета)
+# Лицензионно споразумение за краен потребител на TEKSO (preview)
 
-Версия: beta-2. В сила от 1 декември 2026 г. Заменя предишния текст за бетата.
+Версия: preview-3. В сила от датата на издаване на TEKSO 0.9.5, първата версия, която го съдържа. Заменя версия beta-2.
 
-[English text](#tekso-end-user-license-agreement-beta) · Кой текст надделява: т. 19.
+[English text](#tekso-end-user-license-agreement-preview) · Кой текст надделява: т. 19.
 
 ## 1. Кои сме и какво урежда споразумението
 
 1.1. Лицензодател е Раффи Никогосян, физическо лице, Варна, България, hello@tekso.app („ние“). „Ти“ е лицето или организацията, която инсталира или ползва TEKSO.
 
-1.2. „TEKSO“ е настолното приложение TEKSO за macOS и Windows, MCP сървърът на TEKSO (`tekso-mcp`), пакетите на TEKSO за Claude Desktop (`.mcpb`) и документацията към тях, във всяка версия, която издаваме като безплатна бета, заедно с обновленията на тези версии.
+1.2. „TEKSO“ е настолното приложение TEKSO за macOS и Windows, MCP сървърът на TEKSO (`tekso-mcp`), пакетите на TEKSO за Claude Desktop (`.mcpb`) и документацията към тях, във всяка версия, която издаваме като безплатна preview версия, включително издадените преди като безплатна бета (заедно „preview версии“), заедно с обновленията на тези версии.
 
 1.3. Ти си „потребител“, ако ползваш TEKSO за цели извън своята търговска, стопанска, занаятчийска или професионална дейност. Някои точки дават на потребителите повече защита. Нищо в това споразумение не ти отнема права, които законът ти дава и които не могат да се изключат с договор.
 
@@ -203,13 +203,13 @@ hello@tekso.app. Security problems: security@tekso.app.
 
 3.4. Всички права, които не са изрично дадени, остават при нас. Името TEKSO и логото не ти се лицензират, освен за да посочиш TEKSO вярно.
 
-## 4. Безплатна бета, край на безплатния период и платени версии
+## 4. Preview, край на безплатния период и платени версии
 
-4.1. **Бета.** TEKSO е продукт преди окончателно издание. Може да съдържа грешки, а функции може да се променят или махат в следващи версии. Пази резервни копия на важните си файлове.
+4.1. **Preview.** TEKSO е продукт преди окончателно издание. Може да съдържа грешки, а функции може да се променят или махат в следващи версии. Пази резервни копия на важните си файлове.
 
-4.2. **Безплатно.** Бета версиите са безплатни. Няма да искаме плащане за бета версия нито сега, нито по-късно. TEKSO не иска данни за плащане.
+4.2. **Безплатно.** Preview версиите са безплатни. Няма да искаме плащане за preview версия нито сега, нито по-късно. TEKSO не иска данни за плащане.
 
-4.3. **Без определена крайна дата.** Безплатната бета няма определена крайна дата. „Край на безплатния период“ е датата, след която спираме да издаваме нови безплатни бета версии. Ще я обявим най-малко 60 дни предварително.
+4.3. **Край на безплатния период.** „Край на безплатния период“ е датата, след която спираме да издаваме нови безплатни preview версии. Ще я обявим най-малко 60 дни предварително. Платена версия може да се предлага и преди тази дата, по реда на т. 4.6. Промените в тази точка спрямо версия beta-2 влизат в сила 30 дни след датата на издаване на TEKSO 0.9.5. Дотогава безплатният период няма определена крайна дата и предходното изречение не се прилага.
 
 4.4. **Платени версии.** По-късно може да предложим платени версии на TEKSO. Цена не е определена. Цена, спомената на сайта или в документацията преди обявяването по т. 4.6, е ориентир, а не предложение и не обещание.
 
@@ -217,9 +217,9 @@ hello@tekso.app. Security problems: security@tekso.app.
 
 4.6. **Обявяване.** Ще обявим цената и основните условия на платена версия най-малко 30 дни преди да може да се купи. Края на безплатния период, цената и промените в споразумението обявяваме в бележките към изданията в публичното хранилище на TEKSO в GitHub и на tekso.app, а от версията, която съдържа промяната, и в приложението.
 
-4.7. **Версиите, които вече имаш.** Инсталирана бета версия остава безплатна. В нея няма срок на действие и тя не спира да работи, защото безплатният период е свършил или се е появила платена версия. Можеш да продължиш да я ползваш по това споразумение. Не обещаваме, че ще продължи да работи с бъдещи версии на операционната ти система или че ще получава поправки.
+4.7. **Версиите, които вече имаш.** Инсталирана preview версия остава безплатна. В нея няма срок на действие и тя не спира да работи, защото безплатният период е свършил или се е появила платена версия. Можеш да продължиш да я ползваш по това споразумение. Не обещаваме, че ще продължи да работи с бъдещи версии на операционната ти система или че ще получава поправки.
 
-4.8. **По-ранни версии.** След края на безплатния период последната безплатна бета версия остава за изтегляне на страницата с изданията в публичното хранилище на TEKSO, доколкото това е технически възможно за нас.
+4.8. **По-ранни версии.** След края на безплатния период последната безплатна preview версия остава за изтегляне на страницата с изданията в публичното хранилище на TEKSO, доколкото това е технически възможно за нас.
 
 ## 5. Какво не е позволено
 
@@ -274,7 +274,7 @@ TEKSO позволява подписване на PDF с квалифицира
 
 ## 11. Обновления, поддръжка и сигурност
 
-11.1. Може да издаваме нови версии с поправки, поправки за сигурност и променени функции. По време на бетата не сме длъжни да издаваме обновления, да поддържаме по-стари версии или да даваме поддръжка. Ако не инсталираш обновление, може да останеш без поправките в него.
+11.1. Може да издаваме нови версии с поправки, поправки за сигурност и променени функции. По време на preview периода не сме длъжни да издаваме обновления, да поддържаме по-стари версии или да даваме поддръжка. Ако не инсталираш обновление, може да останеш без поправките в него.
 
 11.2. Обновление се инсталира само когато избереш да го инсталираш, както е описано в т. 8.2, или когато сам инсталираш нова версия.
 
@@ -284,9 +284,9 @@ TEKSO позволява подписване на PDF с квалифицира
 
 Ако ни изпратиш идеи или забележки за TEKSO, позволяваш ни да ги ползваме свободно и без задължения към теб. Това не ни дава права върху документите ти. Не изпращай поверителна информация.
 
-## 13. Без гаранция за безплатната бета
+## 13. Без гаранция за preview версиите
 
-13.1. Безплатната бета се предоставя „както е“ и „както е налична“, без заплащане. В най-пълния обем, който законът позволява, не даваме гаранции, изрични или подразбиращи се, включително че TEKSO е без грешки, годен за определена цел или съвместим с друг софтуер и файлови формати.
+13.1. Preview версиите се предоставят „както са“ и „както са налични“, без заплащане. В най-пълния обем, който законът позволява, не даваме гаранции, изрични или подразбиращи се, включително че TEKSO е без грешки, годен за определена цел или съвместим с друг софтуер и файлови формати.
 
 13.2. Точка 13.1 не ограничава гаранциите или правата, които законът ти дава и които не могат да се изключат, особено като потребител. За платена версия важат законовите права за съответствие.
 
@@ -315,7 +315,7 @@ TEKSO позволява подписване на PDF с квалифицира
 
 16.2. Промяна, която е в твой ущърб, влиза в сила не по-рано от 30 дни след обявяването ѝ, освен ако законът изисква по-рано.
 
-16.3. Промяната се прилага за версиите, издадени след влизането ѝ в сила. За версия, която вече имаш, продължават да важат условията, които си приел за нея, освен ако приемеш новите условия, например с избора **Приемам**, когато приложението ти ги покаже, или промяната се изисква от закона. Промяна никога не прави инсталирана бета версия платена.
+16.3. Промяната се прилага за версиите, издадени след влизането ѝ в сила. За версия, която вече имаш, продължават да важат условията, които си приел за нея, освен ако приемеш новите условия, например с избора **Приемам**, когато приложението ти ги покаже, или промяната се изисква от закона. Промяна никога не прави инсталирана preview версия платена.
 
 16.4. Ако нова версия идва с променени условия, приложението ти ги показва при следващото стартиране и иска съгласието ти. Ако не ги приемеш, можеш да излезеш и да инсталираш по-ранна версия от страницата с изданията.
 
@@ -330,7 +330,7 @@ TEKSO позволява подписване на PDF с квалифицира
 ## 18. Общи разпоредби
 
 а) Ако някоя разпоредба на споразумението е недействителна или не може да се приложи спрямо теб, останалите разпоредби остават в сила.
-б) Това споразумение заедно с лицензите с отворен код по т. 6 е цялото споразумение между теб и нас за безплатната бета на TEKSO.
+б) Това споразумение заедно с лицензите с отворен код по т. 6 е цялото споразумение между теб и нас за preview версиите на TEKSO.
 в) Може да прехвърлим споразумението на правоприемник, който продължава TEKSO, например дружество, което го поеме, ако правата ти по него не се намаляват. Ти не можеш да прехвърляш правата си без наше съгласие.
 г) Ако не упражним някое право, това не е отказ от него.
 

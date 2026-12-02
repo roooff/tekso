@@ -10,7 +10,7 @@ These numbers come from our own test, so read them as a guide, not a promise:
 - **Not measured:** photos of paper, folds and stains, stamps over text, handwriting, rotated or mirrored pages, languages other than Bulgarian and English, and real office scans from a scanner or phone. Accuracy there can be clearly worse.
 - Error rates are against the known text: **CER** is the share of wrong characters, **WER** the share of wrong words (a word with one wrong letter counts as wrong). Lower is better. Measured on a Mac with an M4 chip.
 
-## Result (beta, default settings)
+## Result (preview, default settings)
 
 Across all 64 images: **0.53 % of characters and 2.6 % of words wrong** (about 1 wrong word in 38).
 

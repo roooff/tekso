@@ -2,7 +2,7 @@
 
 [Български](bg/install.md) · [Docs index](README.md)
 
-TEKSO is in beta and runs on macOS 12 or later (Apple Silicon; an Intel build is not available yet) and Windows 10 or later (64-bit).
+TEKSO is available in preview and runs on macOS 12 or later (Apple Silicon; an Intel build is not available yet) and Windows 10 or later (64-bit).
 
 ## 1. Download
 
@@ -35,7 +35,7 @@ Get-FileHash $env:USERPROFILE\Downloads\<file-name> -Algorithm SHA256
 
 ## 4. First launch of an unsigned app
 
-The beta installers are not code-signed, so your system asks once.
+The preview installers are not code-signed, so your system asks once.
 
 **macOS**
 

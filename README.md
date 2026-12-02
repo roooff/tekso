@@ -4,7 +4,7 @@
 
 **One app for the documents you already have. Text, spreadsheets, presentations and PDF. No account, no cloud, no subscription pile.**
 
-Office work should not mean a different app, a different bill and a different login for every file type. TEKSO opens the formats people already use (Word, Excel, PowerPoint, PDF and OpenDocument files, among others) in one small desktop app. Your files stay on your computer. If you want an AI assistant to help, it is optional, and you decide what it may do. Free during the beta. A paid version may come later; its price is not set yet.
+Office work should not mean a different app, a different bill and a different login for every file type. TEKSO opens the formats people already use (Word, Excel, PowerPoint, PDF and OpenDocument files, among others) in one small desktop app. Your files stay on your computer. If you want an AI assistant to help, it is optional, and you decide what it may do. Available in preview. A paid version is planned; its price is not set yet.
 
 *Made by one person in Varna, Bulgaria.*
 
@@ -18,7 +18,7 @@ Office work should not mean a different app, a different bill and a different lo
 
 ## File formats
 
-What the app opens and saves, checked against the code of the current beta:
+What the app opens and saves, checked against the code of the current preview:
 
 | Kind | Opens | Saves |
 |---|---|---|
@@ -79,15 +79,15 @@ These are plans, not promises, and they have no dates.
 - **Helpers for Bulgarian institution filings:** TEKSO prepares the file, the human signs and submits.
 - **A polished new interface** and the TEKSO visual identity.
 
-## Beta and price, honestly
+## Preview and price, honestly
 
-TEKSO is in **beta**. During the beta the app is **free**, and the beta has no end date.
+TEKSO is **available in preview**.
 
-A paid version may come later; its price is not set yet. We will announce it at least **30 days** before it starts, and nothing will be charged without your explicit consent. An installed beta does not become paid retroactively. Details: [EULA](EULA.md), section 4.
+A paid version is planned; its price is not set yet. We will announce it at least **30 days** before it starts, and nothing will be charged without your explicit consent. An installed preview or beta version does not become paid retroactively. Details: [EULA](EULA.md), section 4.
 
-Like any beta, the app may contain bugs. Keep backups of your important files. Compatibility with Microsoft Office is best effort, and complex documents may look different. For QES, the legal effect of a signature depends on your certificate provider, your card and the validity of your certificate. TEKSO is a tool, not legal advice.
+As a preview, the app may contain bugs. Keep backups of your important files. Compatibility with Microsoft Office is best effort, and complex documents may look different. For QES, the legal effect of a signature depends on your certificate provider, your card and the validity of your certificate. TEKSO is a tool, not legal advice.
 
-## Not in the beta (yet)
+## Not in the preview yet
 
 - No real-time collaboration. This is by design: TEKSO is local.
 - No macros. They are preserved in files, but not run.
@@ -101,9 +101,9 @@ Installers (Windows and macOS) are in the **Releases** section of this page.
 
 - System requirements: Windows 10 or later (64-bit), macOS 12 or later.
 - Checksums (SHA-256): published with each release.
-- Beta installers are **not code-signed**. Windows SmartScreen and macOS Gatekeeper may show a warning on first launch.
+- Preview installers are **not code-signed**. Windows SmartScreen and macOS Gatekeeper may show a warning on first launch.
 
-### First launch of an unsigned beta
+### First launch of the unsigned preview
 
 Code signing will come with the paid version. Until then, your system asks once:
 
@@ -142,7 +142,7 @@ hello@tekso.app · https://tekso.app
 
 **Едно приложение за документите, които вече имаш. Текст, таблици, презентации и PDF. Без акаунт, без облак, без купчина абонаменти.**
 
-Офис работата не бива да значи различно приложение, различна сметка и различен вход за всеки вид файл. TEKSO отваря формати, които хората вече ползват (файлове на Word, Excel, PowerPoint, PDF и OpenDocument, и други), в едно малко приложение за компютъра. Файловете остават на твоя компютър. Помощта от AI е по избор и ти решаваш какво му позволяваш. Безплатно по време на бетата. По-късно може да има платена версия; цената ѝ още не е определена.
+Офис работата не бива да значи различно приложение, различна сметка и различен вход за всеки вид файл. TEKSO отваря формати, които хората вече ползват (файлове на Word, Excel, PowerPoint, PDF и OpenDocument, и други), в едно малко приложение за компютъра. Файловете остават на твоя компютър. Помощта от AI е по избор и ти решаваш какво му позволяваш. Налично в preview. Планираме платена версия; цената ѝ още не е определена.
 
 *Направено от един човек във Варна.*
 
@@ -156,7 +156,7 @@ hello@tekso.app · https://tekso.app
 
 ## Файлови формати
 
-Какво приложението отваря и записва, сверено с кода на текущата бета:
+Какво приложението отваря и записва, сверено с кода на текущата предварителна версия:
 
 | Вид | Отваря | Записва |
 |---|---|---|
@@ -217,15 +217,15 @@ hello@tekso.app · https://tekso.app
 - **Помощници за подаване към български институции:** TEKSO подготвя файла, човекът подписва и подава.
 - **Изчистен нов интерфейс** и визуалната идентичност на TEKSO.
 
-## Бета и цена, честно
+## Preview и цена, честно
 
-TEKSO е в **бета**. По време на бетата приложението е **безплатно** и бетата няма крайна дата.
+TEKSO е **наличен в preview**.
 
-По-късно може да има платена версия; цената ѝ още не е определена. Ще я обявим най-малко **30 дни** преди да започне и няма да се таксува нищо без твоето изрично съгласие. Инсталирана бета версия не става платена със задна дата. Подробности: [EULA](EULA.md), т. 4.
+Планираме платена версия; цената ѝ още не е определена. Ще я обявим най-малко **30 дни** преди да започне и няма да се таксува нищо без твоето изрично съгласие. Инсталирана предварителна или бета версия не става платена със задна дата. Подробности: [EULA](EULA.md), т. 4.
 
-Като всяка бета, приложението може да съдържа грешки. Прави си копия на важните файлове. Съвместимостта с Microsoft Office е по най-добро усилие и сложни документи може да изглеждат различно. При КЕП правната сила на подписа зависи от твоя удостоверител, картата и валидността на сертификата. TEKSO е инструмент, не правен съвет.
+Като предварителна версия, приложението може да съдържа грешки. Прави си копия на важните файлове. Съвместимостта с Microsoft Office е по най-добро усилие и сложни документи може да изглеждат различно. При КЕП правната сила на подписа зависи от твоя удостоверител, картата и валидността на сертификата. TEKSO е инструмент, не правен съвет.
 
-## Няма в бетата (още)
+## Още го няма в preview
 
 - Няма съвместна работа в реално време. Това е нарочно: TEKSO е локално.
 - Няма макроси. Запазват се във файловете, но не се изпълняват.
@@ -239,9 +239,9 @@ TEKSO е в **бета**. По време на бетата приложение
 
 - Системни изисквания: Windows 10 или по-нов (64-битов), macOS 12 или по-нов.
 - Контролни суми (SHA-256): публикуват се към всяко издание.
-- Инсталаторите на бетата **не са подписани** със сертификат. Windows SmartScreen и macOS Gatekeeper може да покажат предупреждение при първото отваряне.
+- Инсталаторите на предварителната версия **не са подписани** със сертификат. Windows SmartScreen и macOS Gatekeeper може да покажат предупреждение при първото отваряне.
 
-### Първо отваряне на неподписаната бета
+### Първо отваряне на неподписаната предварителна версия
 
 Подписът ще дойде с платената версия. Дотогава системата пита веднъж:
 
