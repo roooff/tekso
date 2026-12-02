@@ -8,6 +8,7 @@
 - [OCR accuracy and limits](ocr.md): what was measured and where it is weak
 - [Privacy](privacy.md): what leaves your computer and how to delete data
 - [FAQ](faq.md)
+- [Release notes: beta 0.9.4](release-notes/0.9.4.md)
 - [Release notes: beta 0.9.3](release-notes/0.9.3.md)
 - [Release notes: Preview 0.9.2](release-notes/0.9.2.md)
 - [Release notes: Preview 0.9.1](release-notes/0.9.1.md)
