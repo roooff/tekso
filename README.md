@@ -4,13 +4,13 @@
 
 **One app for the documents you already have. Text, spreadsheets, presentations and PDF. No account, no cloud, no subscription pile.**
 
-Office work should not mean a different app, a different bill and a different login for every file type. TEKSO opens the formats people already use (Word, Excel, PowerPoint, PDF and OpenDocument files, among others) in one small desktop app. Your files stay on your computer. If you want an AI assistant to help, it is optional, and you decide what it may do. Free during the beta. Later, about 5 to 7 EUR per year.
+Office work should not mean a different app, a different bill and a different login for every file type. TEKSO opens the formats people already use (Word, Excel, PowerPoint, PDF and OpenDocument files, among others) in one small desktop app. Your files stay on your computer. If you want an AI assistant to help, it is optional, and you decide what it may do. Free during the beta. A paid version may come later; its price is not set yet.
 
 *Made by one person in Varna, Bulgaria.*
 
 ## Why TEKSO
 
-- **One app, not a bundle of bills.** Text, spreadsheets, presentations and PDF live in one place. One small yearly price later, not separate apps with separate prices.
+- **One app, not a bundle of bills.** Text, spreadsheets, presentations and PDF live in one place, not in separate apps with separate prices.
 - **Your formats, not ours.** Open and save `.docx`, `.xlsx` and `.pptx`. Open `.odt`, `.ods` and `.odp` too (an `.odt` is saved back as `.odt`). Nothing to convert, nobody to ask. The full list is under "File formats" below.
 - **Your files stay yours.** No account. No cloud. No telemetry. Files leave your computer only if you hand them to an AI of your choice. The app asks GitHub for new versions, and you can turn that off.
 - **AI on your terms.** AI is optional and off until you turn it on. A password or PIN you type into TEKSO's own window is not sent to the AI.
@@ -83,7 +83,7 @@ These are plans, not promises, and they have no dates.
 
 TEKSO is in **beta**. During the beta the app is **free**, and the beta has no end date.
 
-Later it will cost about **5 to 7 EUR per year**. The price is not final. We will announce it at least **30 days** before it starts, and nothing will be charged without your explicit consent. An installed beta does not become paid retroactively. Details: [EULA](EULA.md), section 3.
+A paid version may come later; its price is not set yet. We will announce it at least **30 days** before it starts, and nothing will be charged without your explicit consent. An installed beta does not become paid retroactively. Details: [EULA](EULA.md), section 4.
 
 Like any beta, the app may contain bugs. Keep backups of your important files. Compatibility with Microsoft Office is best effort, and complex documents may look different. For QES, the legal effect of a signature depends on your certificate provider, your card and the validity of your certificate. TEKSO is a tool, not legal advice.
 
@@ -142,13 +142,13 @@ hello@tekso.app · https://tekso.app
 
 **Едно приложение за документите, които вече имаш. Текст, таблици, презентации и PDF. Без акаунт, без облак, без купчина абонаменти.**
 
-Офис работата не бива да значи различно приложение, различна сметка и различен вход за всеки вид файл. TEKSO отваря формати, които хората вече ползват (файлове на Word, Excel, PowerPoint, PDF и OpenDocument, и други), в едно малко приложение за компютъра. Файловете остават на твоя компютър. Помощта от AI е по избор и ти решаваш какво му позволяваш. Безплатно по време на бетата. По-късно, около 5 до 7 EUR годишно.
+Офис работата не бива да значи различно приложение, различна сметка и различен вход за всеки вид файл. TEKSO отваря формати, които хората вече ползват (файлове на Word, Excel, PowerPoint, PDF и OpenDocument, и други), в едно малко приложение за компютъра. Файловете остават на твоя компютър. Помощта от AI е по избор и ти решаваш какво му позволяваш. Безплатно по време на бетата. По-късно може да има платена версия; цената ѝ още не е определена.
 
 *Направено от един човек във Варна.*
 
 ## Защо TEKSO
 
-- **Едно приложение, не пакет от сметки.** Текст, таблици, презентации и PDF на едно място. По-късно една малка годишна цена, а не отделни приложения с отделни цени.
+- **Едно приложение, не пакет от сметки.** Текст, таблици, презентации и PDF на едно място, а не в отделни приложения с отделни цени.
 - **Твоите формати, не нашите.** Отваряй и записвай `.docx`, `.xlsx` и `.pptx`. Отваряй и `.odt`, `.ods` и `.odp` (`.odt` се записва обратно като `.odt`). Няма какво да се преобразува и никого не трябва да питаш. Пълният списък е в «Файлови формати» по-долу.
 - **Файловете остават твои.** Без акаунт. Без облак. Без телеметрия. Файловете напускат компютъра само ако сам ги дадеш на AI по свой избор. Приложението пита GitHub за нови версии и това може да се изключи.
 - **AI при твоите условия.** AI е по избор и е изключен, докато не го включиш. Парола или PIN, въведени в собствения прозорец на TEKSO, не се изпращат на AI.
@@ -221,7 +221,7 @@ hello@tekso.app · https://tekso.app
 
 TEKSO е в **бета**. По време на бетата приложението е **безплатно** и бетата няма крайна дата.
 
-По-късно ще струва около **5 до 7 EUR годишно**. Цената не е окончателна. Ще я обявим най-малко **30 дни** преди да започне и няма да се таксува нищо без твоето изрично съгласие. Инсталирана бета версия не става платена със задна дата. Подробности: [EULA](EULA.md), т. 3.
+По-късно може да има платена версия; цената ѝ още не е определена. Ще я обявим най-малко **30 дни** преди да започне и няма да се таксува нищо без твоето изрично съгласие. Инсталирана бета версия не става платена със задна дата. Подробности: [EULA](EULA.md), т. 4.
 
 Като всяка бета, приложението може да съдържа грешки. Прави си копия на важните файлове. Съвместимостта с Microsoft Office е по най-добро усилие и сложни документи може да изглеждат различно. При КЕП правната сила на подписа зависи от твоя удостоверител, картата и валидността на сертификата. TEKSO е инструмент, не правен съвет.
 

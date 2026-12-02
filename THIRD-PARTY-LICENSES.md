@@ -6,29 +6,40 @@ TEKSO ползва изброените компоненти с отворен �
 
 ## Fonts shipped in the app
 
-All of these families are licensed under the SIL Open Font License, Version 1.1 (https://openfontlicense.org) and shipped unmodified. The Liberation families and Carlito are used by OCR with the `editable` mode (visible text in the closest matching font) and are in the app's resources (`fonts/` and `licenses/fonts/`). Source Serif 4 (the font of new documents), Carlito and Liberation Mono are also built into the app for editing and PDF export.
+All of these families are licensed under the SIL Open Font License, Version 1.1 (https://openfontlicense.org) and shipped unmodified. The Liberation families and Carlito are used by OCR with the `editable` mode (visible text in the closest matching font) and are in the app's resources (`fonts/` and `licenses/fonts/`). Source Serif 4 (the font of new documents), Carlito and Liberation Mono are also built into the app for editing and PDF export. Noto Sans Hebrew and Noto Sans Arabic are built into the app as fallback fonts for Hebrew and Arabic characters that Carlito does not have (on screen, in PDF export of presentations and in spreadsheet printing and PDF export); the full text of their license comes with the app in its third-party license file.
 
 | Font | Files | Copyright | License |
 |---|---|---|---|
 | Liberation Sans, Liberation Serif, Liberation Mono 2.1.5 | 12 (Regular, Bold, Italic, Bold Italic of each) | Digitized data copyright (c) 2010 Google Corporation with Reserved Font Arimo, Tinos and Cousine. Copyright (c) 2012 Red Hat, Inc. with Reserved Font Name Liberation. | SIL OFL 1.1, source https://github.com/liberationfonts/liberation-fonts |
 | Source Serif 4 (4.005) | 4 (Regular, Bold, Italic, Bold Italic) | Copyright 2014 - 2023 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source' | SIL OFL 1.1, source https://github.com/adobe-fonts/source-serif |
 | Carlito | 4 (Regular, Bold, Italic, Bold Italic) | Copyright 2013 The Carlito Project Authors (https://github.com/googlefonts/carlito), with Reserved Font Name "Carlito" | SIL OFL 1.1, source https://github.com/googlefonts/carlito |
+| Noto Sans Hebrew (3.001) | 1 (Regular) | Copyright 2024 The Noto Project Authors (https://github.com/notofonts/hebrew). Noto is a trademark of Google Inc. | SIL OFL 1.1, source https://github.com/notofonts/hebrew |
+| Noto Sans Arabic (2.013) | 1 (Regular) | Copyright 2022 The Noto Project Authors (https://github.com/notofonts/arabic). Noto is a trademark of Google LLC | SIL OFL 1.1, source https://github.com/notofonts/arabic |
 
 The font files in the app are not changed and not sold on their own. A PDF written by OCR embeds only the glyphs it uses (a subset); that is the usual way fonts are embedded in documents.
 
 ## Hyphenation patterns / Модели за сричкопренасяне
 
-Hyphenation uses the `hypher` crate with patterns from the tex-hyphen project for Bulgarian (Copyright (C) 2000, 2004, 2017 Anton Zinoviev), English, German, French, Russian, Ukrainian, Spanish and Italian, each under its own license. The NOTICE file of hypher is reproduced verbatim at the end of this document.
+Hyphenation uses the `hypher` library with patterns from the tex-hyphen project for Bulgarian (Copyright (C) 2000, 2004, 2017 Anton Zinoviev), English, German, French, Russian, Ukrainian, Spanish and Italian, each under its own license. The NOTICE file of hypher is reproduced verbatim at the end of this document.
 
-Сричкопренасянето ползва crate `hypher` с модели от проекта tex-hyphen за български (Copyright (C) 2000, 2004, 2017 Anton Zinoviev), английски, немски, френски, руски, украински, испански и италиански, всеки под своя лиценз. Файлът NOTICE на hypher е даден дословно в края на този документ.
+Сричкопренасянето ползва библиотеката `hypher` с модели от проекта tex-hyphen за български (Copyright (C) 2000, 2004, 2017 Anton Zinoviev), английски, немски, френски, руски, украински, испански и италиански, всеки под своя лиценз. Файлът NOTICE на hypher е даден дословно в края на този документ.
+
+## Icons and text recognition models / Икони и модели за разпознаване на текст
+
+- Lucide icons (lucide-static 1.66.0), ISC License, Copyright (c) 2026 Lucide Icons and Contributors. Some icons are derived from the Feather project, MIT License, Copyright (c) 2013-present Cole Bemis.
+- PaddleOCR text recognition models, Apache License 2.0.
+
+The full license texts are in the license file installed with the app. Пълните текстове на лицензите са във файла с лицензи, инсталиран с приложението.
 
 ## Components / Компоненти
 
 | Component | Version | License | Source |
 |---|---|---|---|
 | adler2 | 2.0.1 | 0BSD OR MIT OR Apache-2.0 | https://github.com/oyvindln/adler2 |
+| aead | 0.5.2 | MIT OR Apache-2.0 | https://github.com/RustCrypto/traits |
 | aes | 0.8.4 | MIT OR Apache-2.0 | https://github.com/RustCrypto/block-ciphers |
 | aes | 0.9.3 | MIT OR Apache-2.0 | https://github.com/RustCrypto/block-ciphers |
+| aes-gcm | 0.10.3 | Apache-2.0 OR MIT | https://github.com/RustCrypto/AEADs |
 | aho-corasick | 1.1.5 | Unlicense OR MIT | https://github.com/BurntSushi/aho-corasick |
 | alloc-no-stdlib | 2.0.4 | BSD-3-Clause | https://github.com/dropbox/rust-alloc-no-stdlib |
 | alloc-no-stdlib | 3.0.0 | BSD-3-Clause | https://github.com/dropbox/rust-alloc-no-stdlib |
@@ -84,6 +95,7 @@ Hyphenation uses the `hypher` crate with patterns from the tex-hyphen project fo
 | byteorder | 1.5.0 | Unlicense OR MIT | https://github.com/BurntSushi/byteorder |
 | byteorder-lite | 0.1.0 | Unlicense OR MIT | https://github.com/image-rs/byteorder-lite |
 | bytes | 1.12.1 | MIT | https://github.com/tokio-rs/bytes |
+| bytes | 1.12.2 | MIT | https://github.com/tokio-rs/bytes |
 | cairo-rs | 0.18.5 | MIT | https://github.com/gtk-rs/gtk-rs-core |
 | cairo-sys-rs | 0.18.2 | MIT | https://github.com/gtk-rs/gtk-rs-core |
 | camino | 1.2.6 | MIT OR Apache-2.0 | https://github.com/camino-rs/camino |
@@ -135,6 +147,7 @@ Hyphenation uses the `hypher` crate with patterns from the tex-hyphen project fo
 | cssparser | 0.37.0 | MPL-2.0 | https://github.com/servo/rust-cssparser |
 | cssparser-macros | 0.7.1 | MPL-2.0 | https://github.com/servo/rust-cssparser |
 | ctor | 1.0.13 | Apache-2.0 OR MIT | https://github.com/mmastrac/linktime |
+| ctr | 0.9.2 | MIT OR Apache-2.0 | https://github.com/RustCrypto/block-modes |
 | darling | 0.24.1 | MIT | https://github.com/TedDriggs/darling |
 | darling_core | 0.24.1 | MIT | https://github.com/TedDriggs/darling |
 | darling_macro | 0.24.1 | MIT | https://github.com/TedDriggs/darling |
@@ -177,7 +190,9 @@ Hyphenation uses the `hypher` crate with patterns from the tex-hyphen project fo
 | enumflags2_derive | 0.7.12 | MIT OR Apache-2.0 | https://github.com/meithecatte/enumflags2 |
 | equivalent | 1.0.2 | Apache-2.0 OR MIT | https://github.com/indexmap-rs/equivalent |
 | erased-serde | 0.4.10 | MIT OR Apache-2.0 | https://github.com/dtolnay/erased-serde |
+| erased-serde | 0.4.11 | MIT OR Apache-2.0 | https://github.com/dtolnay/erased-serde |
 | errno | 0.3.14 | MIT OR Apache-2.0 | https://github.com/lambda-fairy/rust-errno |
+| errno | 0.3.15 | MIT OR Apache-2.0 | https://github.com/lambda-fairy/rust-errno |
 | euclid | 0.22.14 | MIT OR Apache-2.0 | https://github.com/servo/euclid |
 | event-listener | 5.4.2 | Apache-2.0 OR MIT | https://github.com/smol-rs/event-listener |
 | event-listener-strategy | 0.5.4 | Apache-2.0 OR MIT | https://github.com/smol-rs/event-listener-strategy |
@@ -222,6 +237,7 @@ Hyphenation uses the `hypher` crate with patterns from the tex-hyphen project fo
 | getrandom | 0.2.17 | MIT OR Apache-2.0 | https://github.com/rust-random/getrandom |
 | getrandom | 0.3.4 | MIT OR Apache-2.0 | https://github.com/rust-random/getrandom |
 | getrandom | 0.4.3 | MIT OR Apache-2.0 | https://github.com/rust-random/getrandom |
+| ghash | 0.5.1 | Apache-2.0 OR MIT | https://github.com/RustCrypto/universal-hashes |
 | gif | 0.14.2 | MIT OR Apache-2.0 | https://github.com/image-rs/image-gif |
 | gio | 0.18.4 | MIT | https://github.com/gtk-rs/gtk-rs-core |
 | gio-sys | 0.18.1 | MIT | https://github.com/gtk-rs/gtk-rs-core |
@@ -311,6 +327,7 @@ Hyphenation uses the `hypher` crate with patterns from the tex-hyphen project fo
 | jni-sys-macros | 0.4.1 | MIT OR Apache-2.0 | https://github.com/jni-rs/jni-sys |
 | jpeg-encoder | 0.7.1 | (MIT OR Apache-2.0) AND IJG | https://github.com/vstroebel/jpeg-encoder |
 | js-sys | 0.3.106 | MIT OR Apache-2.0 | https://github.com/wasm-bindgen/wasm-bindgen/tree/master/crates/js-sys |
+| js-sys | 0.3.107 | MIT OR Apache-2.0 | https://github.com/wasm-bindgen/wasm-bindgen/tree/master/crates/js-sys |
 | json-patch | 4.2.0 | MIT/Apache-2.0 | https://github.com/idubrov/json-patch |
 | jsonptr | 0.7.1 | MIT OR Apache-2.0 | https://github.com/chanced/jsonptr |
 | keccak | 0.1.6 | Apache-2.0 OR MIT | https://github.com/RustCrypto/sponges/tree/master/keccak |
@@ -321,6 +338,7 @@ Hyphenation uses the `hypher` crate with patterns from the tex-hyphen project fo
 | libappindicator | 0.9.0 | Apache-2.0 OR MIT |  |
 | libappindicator-sys | 0.9.0 | Apache-2.0 OR MIT |  |
 | libc | 0.2.190 | MIT OR Apache-2.0 | https://github.com/rust-lang/libc |
+| libc | 0.2.191 | MIT OR Apache-2.0 | https://github.com/rust-lang/libc |
 | libdbus-sys | 0.2.7 | Apache-2.0/MIT | https://github.com/diwic/dbus-rs |
 | libloading | 0.7.4 | ISC | https://github.com/nagisa/rust_libloading/ |
 | libloading | 0.8.9 | ISC | https://github.com/nagisa/rust_libloading/ |
@@ -330,6 +348,7 @@ Hyphenation uses the `hypher` crate with patterns from the tex-hyphen project fo
 | linux-raw-sys | 0.12.1 | Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT | https://github.com/sunfishcode/linux-raw-sys |
 | litemap | 0.8.3 | Unicode-3.0 | https://github.com/unicode-org/icu4x |
 | lock_api | 0.4.14 | MIT OR Apache-2.0 | https://github.com/Amanieu/parking_lot |
+| lock_api | 0.5.0 | MIT OR Apache-2.0 | https://github.com/Amanieu/parking_lot |
 | log | 0.4.34 | MIT OR Apache-2.0 | https://github.com/rust-lang/log |
 | lopdf | 0.45.0 | MIT | https://github.com/J-F-Liu/lopdf.git |
 | maplit | 1.0.2 | MIT/Apache-2.0 | https://github.com/bluss/maplit |
@@ -386,6 +405,7 @@ Hyphenation uses the `hypher` crate with patterns from the tex-hyphen project fo
 | objc2-user-notifications | 0.3.2 | Zlib OR Apache-2.0 OR MIT | https://github.com/madsmtm/objc2 |
 | objc2-web-kit | 0.3.2 | Zlib OR Apache-2.0 OR MIT | https://github.com/madsmtm/objc2 |
 | once_cell | 1.21.4 | MIT OR Apache-2.0 | https://github.com/matklad/once_cell |
+| opaque-debug | 0.3.1 | MIT OR Apache-2.0 | https://github.com/RustCrypto/utils |
 | openssl-probe | 0.2.2 | MIT OR Apache-2.0 | https://github.com/rustls/openssl-probe |
 | option-ext | 0.2.0 | MPL-2.0 | https://github.com/soc/option-ext.git |
 | ordered-stream | 0.2.0 | MIT OR Apache-2.0 | https://github.com/danieldg/ordered-stream |
@@ -395,7 +415,9 @@ Hyphenation uses the `hypher` crate with patterns from the tex-hyphen project fo
 | pango-sys | 0.18.0 | MIT | https://github.com/gtk-rs/gtk-rs-core |
 | parking | 2.2.1 | Apache-2.0 OR MIT | https://github.com/smol-rs/parking |
 | parking_lot | 0.12.5 | MIT OR Apache-2.0 | https://github.com/Amanieu/parking_lot |
+| parking_lot | 0.13.0 | MIT OR Apache-2.0 | https://github.com/Amanieu/parking_lot |
 | parking_lot_core | 0.9.12 | MIT OR Apache-2.0 | https://github.com/Amanieu/parking_lot |
+| parking_lot_core | 0.10.0 | MIT OR Apache-2.0 | https://github.com/Amanieu/parking_lot |
 | pastey | 0.2.3 | MIT OR Apache-2.0 | https://github.com/as1100k/pastey |
 | pdf-writer | 0.15.0 | MIT OR Apache-2.0 | https://github.com/typst/pdf-writer |
 | pem-rfc7468 | 0.7.0 | Apache-2.0 OR MIT | https://github.com/RustCrypto/formats/tree/master/pem-rfc7468 |
@@ -417,6 +439,7 @@ Hyphenation uses the `hypher` crate with patterns from the tex-hyphen project fo
 | png | 0.18.1 | MIT OR Apache-2.0 | https://github.com/image-rs/image-png |
 | polling | 3.11.0 | Apache-2.0 OR MIT | https://github.com/smol-rs/polling |
 | polycool | 0.4.0 | MIT OR Apache-2.0 | https://github.com/linebender/kurbo |
+| polyval | 0.6.2 | Apache-2.0 OR MIT | https://github.com/RustCrypto/universal-hashes |
 | portable-atomic | 1.15.0 | Apache-2.0 OR MIT | https://github.com/taiki-e/portable-atomic |
 | portable-atomic-util | 0.2.8 | Apache-2.0 OR MIT | https://github.com/taiki-e/portable-atomic-util |
 | potential_utf | 0.1.6 | Unicode-3.0 | https://github.com/unicode-org/icu4x |
@@ -457,6 +480,7 @@ Hyphenation uses the `hypher` crate with patterns from the tex-hyphen project fo
 | read-fonts | 0.43.3 | MIT OR Apache-2.0 | https://github.com/googlefonts/fontations |
 | read-fonts | 0.45.0 | MIT OR Apache-2.0 | https://github.com/googlefonts/fontations |
 | redox_syscall | 0.5.18 | MIT | https://gitlab.redox-os.org/redox-os/syscall |
+| redox_syscall | 0.9.5 | MIT | https://gitlab.redox-os.org/redox-os/kernel |
 | redox_users | 0.5.3 | MIT | https://gitlab.redox-os.org/redox-os/users |
 | ref-cast | 1.0.27 | MIT OR Apache-2.0 | https://github.com/dtolnay/ref-cast |
 | ref-cast-impl | 1.0.27 | MIT OR Apache-2.0 | https://github.com/dtolnay/ref-cast |
@@ -592,9 +616,11 @@ Hyphenation uses the `hypher` crate with patterns from the tex-hyphen project fo
 | toml | 1.1.8+spec-1.1.0 | MIT OR Apache-2.0 | https://github.com/toml-rs/toml |
 | toml_datetime | 0.6.3 | MIT OR Apache-2.0 | https://github.com/toml-rs/toml |
 | toml_datetime | 1.1.2+spec-1.1.0 | MIT OR Apache-2.0 | https://github.com/toml-rs/toml |
+| toml_datetime | 1.1.3+spec-1.1.0 | MIT OR Apache-2.0 | https://github.com/toml-rs/toml |
 | toml_edit | 0.19.15 | MIT OR Apache-2.0 | https://github.com/toml-rs/toml |
 | toml_edit | 0.20.2 | MIT OR Apache-2.0 | https://github.com/toml-rs/toml |
 | toml_edit | 0.25.17+spec-1.1.0 | MIT OR Apache-2.0 | https://github.com/toml-rs/toml |
+| toml_edit | 0.25.19+spec-1.1.0 | MIT OR Apache-2.0 | https://github.com/toml-rs/toml |
 | toml_parser | 1.1.5+spec-1.1.0 | MIT OR Apache-2.0 | https://github.com/toml-rs/toml |
 | toml_writer | 1.1.3+spec-1.1.0 | MIT OR Apache-2.0 | https://github.com/toml-rs/toml |
 | tower | 0.5.3 | MIT | https://github.com/tower-rs/tower |
@@ -626,6 +652,7 @@ Hyphenation uses the `hypher` crate with patterns from the tex-hyphen project fo
 | unicode-normalization | 0.1.25 | MIT OR Apache-2.0 | https://github.com/unicode-rs/unicode-normalization |
 | unicode-properties | 0.1.4 | MIT/Apache-2.0 | https://github.com/unicode-rs/unicode-properties |
 | unicode-segmentation | 1.13.3 | MIT OR Apache-2.0 | https://github.com/unicode-rs/unicode-segmentation |
+| universal-hash | 0.5.1 | MIT OR Apache-2.0 | https://github.com/RustCrypto/traits |
 | untrusted | 0.9.0 | ISC | https://github.com/briansmith/untrusted |
 | url | 2.5.8 | MIT OR Apache-2.0 | https://github.com/servo/rust-url |
 | urlpattern | 0.6.0 | MIT | https://github.com/denoland/rust-urlpattern |
@@ -702,6 +729,7 @@ Hyphenation uses the `hypher` crate with patterns from the tex-hyphen project fo
 | windows_x86_64_msvc | 0.52.6 | MIT OR Apache-2.0 | https://github.com/microsoft/windows-rs |
 | winnow | 0.5.40 | MIT | https://github.com/winnow-rs/winnow |
 | winnow | 1.0.4 | MIT | https://github.com/winnow-rs/winnow |
+| winnow | 1.0.5 | MIT | https://github.com/winnow-rs/winnow |
 | winreg | 0.56.0 | MIT | https://github.com/gentoo90/winreg-rs |
 | wit-bindgen | 0.57.1 | Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT | https://github.com/bytecodealliance/wit-bindgen |
 | write-fonts | 0.48.1 | MIT OR Apache-2.0 | https://github.com/googlefonts/fontations |

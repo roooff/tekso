@@ -31,6 +31,8 @@ Turn read-only off only if you want the assistant to save changes to files in th
 
 When it is allowed to write, the assistant changes documents directly; changes are not guaranteed to be shown as proposals first. Always check what it changed: AI can be wrong. Keep a copy of important files.
 
+From 0.9.3, writing to a named file that already exists needs an explicit overwrite request from the assistant. This guards against accidents; it does not stop an assistant that is allowed to write from asking for the overwrite. Turn on read-only if files must not change.
+
 In the Claude panel you can:
 
 - see who is connected and a **Log of calls on this document**;

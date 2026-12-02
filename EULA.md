@@ -1,245 +1,343 @@
-# End User License Agreement (EULA) for TEKSO
+# TEKSO End User License Agreement (beta)
 
-> **DRAFT.** Not reviewed by a lawyer. [Bracketed] fields are filled in before publishing.
+Version: beta-2. Effective date: 1 December 2026. It replaces the earlier beta text.
 
-Version: beta. Effective date: [date].
-Which language prevails: see section 16.
+[Български текст](#лицензионно-споразумение-за-краен-потребител-на-tekso-бета) · Which text prevails: section 19.
 
-## 1. Parties
+## 1. Who we are and what this agreement covers
 
-Licensor: Raffy Nikoghosyan, a natural person, Varna, Bulgaria, hello@tekso.app ("we"). You, the person or entity that installs or uses TEKSO ("you").
+1.1. The licensor is Raffy Nikoghosyan, a natural person, Varna, Bulgaria, hello@tekso.app ("we", "us"). "You" is the person or organization that installs or uses TEKSO.
 
-By starting TEKSO for the first time and choosing "I agree" you accept this agreement. Installing or using it without such a choice also counts as acceptance, to the extent the law allows.
+1.2. "TEKSO" means the TEKSO desktop app for macOS and Windows, the TEKSO MCP server (`tekso-mcp`), the TEKSO packages for Claude Desktop (`.mcpb`) and their documentation, in every version we publish as a free beta, together with updates to these versions.
 
-If you are a consumer (using TEKSO outside your trade or profession), these terms do not limit the rights the law gives you and that cannot be waived. See section 13.
+1.3. You are a "consumer" if you use TEKSO for purposes outside your trade, business, craft or profession. Some sections give consumers more protection. Nothing in this agreement takes away rights that the law gives you and that cannot be excluded by contract.
 
-## 2. License, not a sale
+## 2. Accepting this agreement
 
-We grant you a non-exclusive, non-transferable right to install and use TEKSO on your own devices for personal or business purposes. We do not sell the software; we license it. All rights not expressly granted remain with us.
+2.1. On first start the TEKSO app shows a short summary of this agreement with **I agree** and **Quit TEKSO**. By choosing **I agree** you accept this agreement. If you choose **Quit TEKSO**, the app closes and you should not use it.
 
-## 3. Beta, free use and future price
+2.2. Some parts of TEKSO do not show that window, for example the package for Claude Desktop and the MCP server started on its own. If you install or use such a part, you accept this agreement by doing so. If you do not agree, do not install or use it, and uninstall it.
 
-3.1. TEKSO is in beta and may contain bugs. Back up your important files.
+2.3. This agreement is published with each release in the public TEKSO repository on GitHub (`github.com/roooff/tekso`) and on tekso.app. You can save or print it.
 
-3.2. During the beta, use is free. The beta has no fixed end date.
+## 3. License
 
-3.3. Later versions may be paid. As an indication we announce roughly 5 to 7 EUR per year. The price is not final and is not a promise. We will announce it at least 30 days before it starts and will not charge anything without your explicit consent.
+3.1. TEKSO is licensed, not sold. We give you a free, non-exclusive, non-transferable right to install and use TEKSO on devices you own or control, for personal or business purposes. If you are an organization, your employees and contractors may use it for your work.
 
-3.4. An already installed beta version does not become paid retroactively. You may keep using it as it is, but without new versions and without guaranteed support.
+3.2. For each version you obtain, this license has no time limit. It ends only as described in section 15.
 
-3.5. We may end the beta by announcing it at least 60 days in advance. The last version then stays available for download, as far as technically possible.
+3.3. You may make the copies you need to install, run and back up TEKSO.
 
-3.6. When TEKSO becomes paid, before payment we will give you the information the law requires: price, functions, compatibility, the right of withdrawal and its conditions.
+3.4. All rights not expressly granted remain with us. The name TEKSO and its logo are not licensed to you, except to refer to TEKSO truthfully.
 
-## 4. What is not allowed
+## 4. Free beta, end of the free period and paid versions
 
-Without our written consent you may not:
+4.1. **Beta.** TEKSO is a pre-release product. It may contain errors, and features may change or be removed in later versions. Keep backups of your important files.
 
-a) sell, rent, sublicense or distribute TEKSO as your own;
-b) modify, rebrand or create derivative works of TEKSO;
-c) circumvent protections or license checks;
-d) decompile or disassemble the software. This does not limit the rights the law does not allow to be excluded: making a backup copy; observing, studying and testing how the program works while using it as intended; correcting errors as needed for use; decompiling for interoperability under the conditions of the law (Directive 2009/24/EC, Articles 5 and 6);
-e) use TEKSO in systems where its failure could endanger life or health (for example aviation or life support).
+4.2. **Free.** Beta versions are free of charge. We will not ask for payment for a beta version, now or later. TEKSO does not ask for payment details.
 
-## 5. Open-source components
+4.3. **No fixed end date.** The free beta has no fixed end date. The "end of the free period" means the date after which we stop publishing new free beta versions. We will announce it at least 60 days in advance.
 
-TEKSO uses open-source components. They are subject to their own licenses (see THIRD-PARTY-LICENSES.md), which take precedence for that component, including your rights under them.
+4.4. **Paid versions.** We may later offer paid versions of TEKSO. No price has been set. Any price mentioned on the website or in documentation before the announcement in section 4.6 is an estimate, not an offer and not a promise.
 
-## 6. Data, privacy and AI
+4.5. **Buying is always your choice.** A paid version will be a separate agreement that you enter only if you choose to buy it. Nothing will be charged without your explicit consent, and nothing is charged automatically. Before you buy, you will receive the information the law requires, including the price, the main features, compatibility and, where it applies, your right of withdrawal.
 
-6.1. TEKSO works locally, with no account and no cloud. We do not receive your files or data about you and do not collect usage data. The app may check GitHub for a newer version and download it; it sends no files or data about you, although GitHub, as with any web request, sees your IP address. A new version is installed only when you choose to. You can turn the automatic check off.
+4.6. **Announcements.** We will announce the price and main terms of a paid version at least 30 days before it can be bought. We announce the end of the free period, the price and changes to this agreement in the release notes in the public TEKSO repository on GitHub and on tekso.app, and, from the version that contains the change, in the app.
 
-6.2. You may optionally connect an AI assistant (for example Claude) through MCP. This is your choice. The content you give it is processed by its provider under its terms and privacy policy. We do not control that provider and are not responsible for its service.
+4.7. **The versions you already have.** A beta version you installed stays free. It contains no time limit and does not stop working because the free period ends or because a paid version appears. You may keep using it under this agreement. We do not promise that it will keep working with future versions of your operating system or that it will receive fixes.
 
-6.3. The AI can read and, if you allow it, change your documents. Changes are not guaranteed to be shown as proposals first. Review them. AI output may be inaccurate, incomplete or unsuitable. It is your responsibility to check it before relying on it. Do not use it for legal, medical or financial decisions without verification.
+4.8. **Earlier versions.** After the free period ends, the last free beta version stays available for download on the releases page of the public TEKSO repository, as far as this is technically possible for us.
 
-6.4. Passwords and PINs are entered only in the TEKSO window and are not passed to the AI assistant.
+## 5. What you may not do
 
-6.5. Personal data you send us (for example your email when you write to us, or public GitHub messages) is used only to reply and for support.
+5.1. Unless we agree in writing, you may not:
 
-## 7. Electronic signature (QES)
+a) sell, rent, lend, sublicense or otherwise distribute TEKSO or a copy of it, or offer it as a service to others. To share TEKSO, share the link to the official download page;
+b) modify TEKSO, remove its notices, rebrand it or create derivative works of it;
+c) circumvent technical protection measures or license checks in TEKSO;
+d) decompile or disassemble TEKSO, except as section 5.2 allows.
 
-TEKSO lets you sign with a qualified electronic signature on a smart card. The legal effect of a signature depends on your trust service provider, your card, drivers and the validity of your certificate, not on TEKSO. We are not a trust service provider and do not give legal advice. Check signed documents before sending them.
+5.2. Section 5.1 does not limit what the law allows without our permission, in particular under Articles 5 and 6 of Directive 2009/24/EC: making a backup copy, observing, studying and testing how TEKSO works while using it as intended, correcting errors where this is needed to use it as intended, and decompiling to achieve interoperability under the conditions of the law.
 
-## 8. Updates and changes to the software
+5.3. TEKSO is not designed or tested for systems in which an error could endanger life, health or safety, such as aviation, medical or life-support systems. Do not rely on it for such purposes.
 
-We may release new versions, including security fixes and changes to features. We do not promise to support old versions. If you do not install an update, you may be left without the protection it provides.
+## 6. Open-source components
 
-## 9. Feedback
+TEKSO contains open-source components. Each is subject to its own license, listed in THIRD-PARTY-LICENSES.md, which is published with TEKSO. For each component, its own license takes precedence over this agreement, including the rights it gives you.
 
-If you send us an idea or remark, you give us a free, non-exclusive license to use it without obligation to you. Do not send confidential information.
+## 7. Your documents and the content in TEKSO
 
-## 10. No warranty
+7.1. Your documents remain yours. We claim no rights in them and do not receive them.
 
-10.1. While TEKSO is free, it is provided "as is" and "as available". To the fullest extent the law allows, we give no warranties, express or implied, including fitness for a particular purpose or absence of errors.
+7.2. The forms in the Forms menu, the sample documents and the templates are drafts and examples. They have not been checked against official sources and are not legal, tax or other professional advice. Check them before you use them.
 
-10.2. When the software is paid and you are a consumer, you have the legal guarantee of conformity and these terms do not limit it.
+## 8. Data, network and privacy
 
-## 11. Limitation of liability
+8.1. TEKSO works on your computer, with no account, no cloud and no telemetry. We do not collect data about how you use it and do not receive your documents or data about you.
 
-11.1. To the fullest extent the law allows, we are not liable for indirect damage, lost profits or data loss, and our total liability is limited to what you paid in the last 12 months or, if you paid nothing, to 50 EUR.
+8.2. **Check for new versions.** While the automatic check is on, which is the default, the app asks GitHub at start for a small file with the number of the latest version. It does not do this on the very first start, so you can turn the check off first. If a newer version exists, the app downloads it in the background from the same releases page and checks it against the TEKSO update signature. It is installed only when you choose **Restart and install**. The request contains no documents, file names, settings, account or identifier. As with any web request, GitHub, and the server it forwards the request to, see your IP address and the time, under GitHub's terms. You can turn the automatic check off on the **Getting started** card or in **Settings → General**. Then TEKSO checks only when you choose **Check for updates** in the menu.
 
-11.2. Nothing in this agreement limits or excludes our liability for:
-a) intent or gross negligence;
-b) death or personal injury;
-c) liability that cannot be limited or excluded by law, including for damage caused by a defective product under Directive (EU) 2024/2853;
-d) your rights as a consumer.
+8.3. **Links.** When you open a web link from TEKSO, for example the link to this agreement, TEKSO passes it to your web browser.
 
-11.3. For business users, the limits in section 11.1 apply to the fullest extent permitted.
+8.4. **Connection to an AI assistant.** When you allow an AI assistant to work with the open TEKSO window, the assistant's software on your computer connects to TEKSO through a local connection on your own computer (address 127.0.0.1), protected with a key. TEKSO does not open this connection to other computers. What the assistant then does with your content is described in section 9.
 
-## 12. Termination
+8.5. **Data on your computer.** TEKSO keeps working data on your computer, such as recovery copies of unsaved work, version history, settings and drafts of forms. TEKSO does not encrypt this data, and it may contain personal data from your documents. Uninstalling does not necessarily remove it. Protect your device. Where the data is kept and how to delete it is described on the privacy page in the TEKSO documentation (`docs/privacy.md`).
 
-You may end this agreement at any time by uninstalling TEKSO. We may end it if you breach section 4, by notifying you. After termination you uninstall the program and delete copies. Sections 4, 9, 11, 13 and 15 survive.
+8.6. **When you contact us.** If you write to us by email or through GitHub, we use your message and contact details only to reply and to support you, and we keep them only as long as needed for that. Messages on GitHub are public and also subject to GitHub's terms. Do not send confidential documents. You have the rights the General Data Protection Regulation (EU) 2016/679 gives you, including access, correction and erasure, and you may complain to a data protection supervisory authority; in Bulgaria this is the Commission for Personal Data Protection.
 
-## 13. Consumer rights, governing law and venue
+## 9. AI assistants
 
-13.1. If you are a consumer, this agreement does not take away the rights given to you by the mandatory law of the country where you usually live, regardless of the governing law in section 13.2. A term that cannot be applied against you does not apply, and the rest continue to apply.
+9.1. Connecting an AI assistant (for example Claude) through MCP is optional. Access for the assistant is off by default, and you decide whether to turn it on.
 
-13.2. Governing law: Bulgarian law, without affecting the mandatory consumer protection rules in section 13.1.
+9.2. The content you let the assistant read is sent by the assistant's software to its provider and processed under that provider's terms and privacy policy. We do not control the provider and are not responsible for its service.
 
-13.3. Venue: for a consumer living in the EU, the statutory jurisdiction rules apply. The consumer may sue in their own country, and we may sue the consumer only there. For everyone else, including business users, the competent court is the Bulgarian court in Varna.
+9.3. When you allow it, the assistant can change documents and save them. Its changes are not guaranteed to be shown as proposals first; in text documents you can ask for tracked changes. Output from an AI may be inaccurate, incomplete or unsuitable. Check it before you rely on it, in particular for legal, medical, tax or financial matters.
 
-13.4. You may complain to a competent authority or use out-of-court dispute resolution where the law provides for it.
+9.4. When TEKSO asks for a password or PIN, you type it into TEKSO's own window and TEKSO does not pass it to the AI assistant. TEKSO cannot protect a password you write in a chat with the assistant, or one written in a document or file the assistant can read. Do not give passwords to the assistant.
 
-## 14. Changes to this agreement
+## 10. Electronic signatures
 
-We may change these terms for a good reason, for example a change in law, features or price. For material changes we will notify you in the app or on this page at least 30 days before they take effect. If you disagree, you may uninstall before that date and end the agreement at no cost. Continuing to use TEKSO afterwards means you accept the changes.
+TEKSO lets you sign PDF files with a qualified electronic signature on a smart card, or with a certificate from a key file, which is not necessarily qualified. The legal effect of a signature depends on your trust service provider, your card, its drivers and the validity of your certificate, not on TEKSO. We are not a trust service provider and do not give legal advice. Check signed documents before you send them.
 
-## 15. General
+## 11. Updates, support and security
 
-a) If a clause is invalid, the rest remain in force.
-b) This is the entire agreement between us regarding TEKSO.
-c) We may assign our rights to a successor. You may not assign yours without our consent.
-d) If we do not exercise a right, that is not a waiver of it.
+11.1. We may publish new versions with fixes, security fixes and changed features. During the beta we are not obliged to publish updates, to support older versions or to provide support. If you do not install an update, you may be left without the fixes it contains.
 
-## 16. Language
+11.2. An update is installed only when you choose to install it, as described in section 8.2, or when you install a new version yourself.
 
-This agreement is in English and Bulgarian. In case of a discrepancy the English text prevails, unless the law of the consumer's country requires otherwise.
+11.3. Please report security problems to security@tekso.app.
 
-## 17. Contact
+## 12. Feedback
 
-hello@tekso.app
+If you send us ideas or remarks about TEKSO, you allow us to use them freely and without obligation to you. This does not give us any right to your documents. Do not send confidential information.
+
+## 13. No warranty for the free beta
+
+13.1. The free beta is provided "as is" and "as available", without payment. To the fullest extent the law allows, we give no warranties, express or implied, including that TEKSO is free of errors, fit for a particular purpose or compatible with other software and file formats.
+
+13.2. Section 13.1 does not limit warranties or rights that the law gives you and that cannot be excluded, in particular as a consumer. For a paid version, the statutory rights for conformity apply.
+
+## 14. Liability
+
+14.1. Nothing in this agreement limits or excludes our liability:
+
+a) for intent or gross negligence;
+b) for death or personal injury;
+c) under product liability law or any other liability that cannot be limited or excluded by law;
+d) in a way that would reduce your mandatory rights as a consumer.
+
+14.2. Otherwise, and to the fullest extent the law allows, we are not liable for indirect or consequential damage, lost profits, or loss of data that regular backups would have prevented. In those cases our total liability is limited to the amount you paid us for TEKSO in the 12 months before the event or, if you paid nothing, to 50 EUR.
+
+## 15. Termination
+
+15.1. You may stop using TEKSO at any time and end this agreement by uninstalling it.
+
+15.2. If you materially breach section 5, your license ends. After it ends, stop using TEKSO and delete your copies.
+
+15.3. Sections 5, 6, 12, 13, 14, 17 and 18 continue to apply after the agreement ends.
+
+## 16. Changes to this agreement
+
+16.1. We may change this agreement for a valid reason, for example a change in the law, in TEKSO's features, or the introduction of paid versions. We announce changes as described in section 4.6.
+
+16.2. A change that is to your disadvantage takes effect no earlier than 30 days after we announce it, unless the law requires it sooner.
+
+16.3. A change applies to versions published after it takes effect. For a version you already have, the terms you accepted for it continue to apply, unless you accept the new terms, for example by choosing **I agree** when the app shows them, or the change is required by law. A change never makes an installed beta version paid.
+
+16.4. If a new version comes with changed terms, the app shows them on its next start and asks you to accept them. If you do not accept them, you can quit and install an earlier version from the releases page.
+
+## 17. Consumer rights, governing law and courts
+
+17.1. This agreement is governed by Bulgarian law. If you are a consumer, this choice does not deprive you of the protection of the mandatory rules of the law of the country where you usually live.
+
+17.2. If you are a consumer living in the European Union, you may bring proceedings in the courts of the country where you live, and we may bring proceedings against you only there. In all other cases the competent court is the Bulgarian court in Varna.
+
+17.3. You may also complain to a competent consumer protection authority, or use an alternative dispute resolution body where the law provides for it.
+
+## 18. General
+
+a) If a provision of this agreement is invalid or cannot be applied to you, the other provisions remain in force.
+b) This agreement, together with the open-source licenses in section 6, is the entire agreement between you and us about the free beta of TEKSO.
+c) We may transfer this agreement to a successor that continues TEKSO, for example a company that takes it over, if your rights under it are not reduced. You may not transfer your rights without our consent.
+d) If we do not enforce a right, we do not waive it.
+
+## 19. Language
+
+This agreement is published in English and Bulgarian. If the two texts differ, the English text prevails. If you are a consumer, the text that is more favorable to you applies.
+
+## 20. Contact
+
+hello@tekso.app. Security problems: security@tekso.app.
 
 ---
 
-# Лицензионно споразумение за краен потребител (EULA) за TEKSO
+# Лицензионно споразумение за краен потребител на TEKSO (бета)
 
-> **ЧЕРНОВА.** Не е преглеждана от юрист. Местата с [ПРОВЕРИ] чакат решение. Полетата в [квадратни скоби] се попълват преди публикуване.
+Версия: beta-2. В сила от 1 декември 2026 г. Заменя предишния текст за бетата.
 
-Версия: бета. Дата на влизане в сила: [дата].
-Езикът, който надделява при разминаване: вж. т. 16.
+[English text](#tekso-end-user-license-agreement-beta) · Кой текст надделява: т. 19.
 
-## 1. Страни
+## 1. Кои сме и какво урежда споразумението
 
-Лицензодател: Раффи Никогосян, физическо лице, Варна, България, hello@tekso.app („ние“). Ти, физическото или юридическото лице, което инсталира или ползва TEKSO („ти“).
+1.1. Лицензодател е Раффи Никогосян, физическо лице, Варна, България, hello@tekso.app („ние“). „Ти“ е лицето или организацията, която инсталира или ползва TEKSO.
 
-Със стартирането на TEKSO за първи път и избор на „Съгласен съм“ приемаш това споразумение. Инсталирането или ползването без такъв избор също означава приемане, доколкото законът го позволява. [ПРОВЕРИ: приемането само чрез инсталиране е слабо спрямо потребители; препоръчва се изричен избор при първото стартиране.]
+1.2. „TEKSO“ е настолното приложение TEKSO за macOS и Windows, MCP сървърът на TEKSO (`tekso-mcp`), пакетите на TEKSO за Claude Desktop (`.mcpb`) и документацията към тях, във всяка версия, която издаваме като безплатна бета, заедно с обновленията на тези версии.
 
-Ако си потребител (ползваш TEKSO извън търговската или професионалната си дейност), тези условия не ограничават правата, които законът ти дава и от които не може да се откажеш. Виж т. 13.
+1.3. Ти си „потребител“, ако ползваш TEKSO за цели извън своята търговска, стопанска, занаятчийска или професионална дейност. Някои точки дават на потребителите повече защита. Нищо в това споразумение не ти отнема права, които законът ти дава и които не могат да се изключат с договор.
 
-## 2. Лиценз, не продажба
+## 2. Приемане
 
-Даваме ти неизключително, непрехвърлимо право да инсталираш и ползваш TEKSO на собствените си устройства за лични или служебни цели. Не продаваме софтуера, а даваме лиценз. Всички права, които не са изрично дадени, остават при нас.
+2.1. При първото стартиране приложението TEKSO показва кратко резюме на споразумението с бутони **Приемам** и **Затвори TEKSO**. С избора **Приемам** приемаш споразумението. Ако избереш **Затвори TEKSO**, приложението се затваря и не бива да го ползваш.
 
-## 3. Бета, безплатно ползване и бъдеща цена
+2.2. Някои части на TEKSO не показват този прозорец, например пакетът за Claude Desktop и самостоятелно пуснатият MCP сървър. Ако инсталираш или ползваш такава част, с това приемаш споразумението. Ако не си съгласен, не я инсталирай и не я ползвай, а я деинсталирай.
 
-3.1. TEKSO е в бета и може да съдържа грешки. Прави резервни копия на важните си файлове.
+2.3. Споразумението се публикува с всяко издание в публичното хранилище на TEKSO в GitHub (`github.com/roooff/tekso`) и на tekso.app. Можеш да го запишеш или отпечаташ.
 
-3.2. По време на бетата ползването е безплатно. Бетата няма определена крайна дата.
+## 3. Лиценз
 
-3.3. Следващите версии могат да бъдат платени. За ориентир обявяваме около 5 до 7 EUR годишно. Цената не е окончателна и не е обещание. Ще я обявим най-малко 30 дни преди да се въведе и няма да таксуваме нищо без твоето изрично съгласие. [ПРОВЕРИ: срокът е препоръка, не законова стойност.]
+3.1. TEKSO се лицензира, не се продава. Даваме ти безвъзмездно, неизключително и непрехвърлимо право да инсталираш и ползваш TEKSO на устройства, които притежаваш или контролираш, за лични или служебни цели. Ако си организация, твоите служители и изпълнители могат да го ползват за работата ти.
 
-3.4. Вече инсталирана бета версия не става платена със задна дата. Можеш да я ползваш така, както е, но без нови версии и без гарантирана поддръжка. [ПРОВЕРИ: реши дали обещаваш, че инсталираната бета ще работи без срок.]
+3.2. За всяка версия, която получиш, лицензът е без срок. Прекратява се само както е описано в т. 15.
 
-3.5. Можем да прекратим бетата, като го обявим най-малко 60 дни предварително. Тогава последната версия остава на разположение за изтегляне, доколкото е технически възможно. [ПРОВЕРИ: срокът е препоръка.]
+3.3. Можеш да правиш копията, нужни за инсталиране, работа и резервно копие на TEKSO.
 
-3.6. Когато TEKSO стане платено, преди плащане ще ти дадем информацията, която законът изисква: цена, функции, съвместимост, право на отказ и условията за него. [ПРОВЕРИ: за потребители в ЕС има 14-дневно право на отказ от договор от разстояние; при незабавно доставено цифрово съдържание се изисква изрично съгласие и потвърждение, че правото се губи. Настрой плащането така, когато го въведеш.]
+3.4. Всички права, които не са изрично дадени, остават при нас. Името TEKSO и логото не ти се лицензират, освен за да посочиш TEKSO вярно.
 
-## 4. Какво не е позволено
+## 4. Безплатна бета, край на безплатния период и платени версии
 
-Без нашето писмено съгласие не можеш:
+4.1. **Бета.** TEKSO е продукт преди окончателно издание. Може да съдържа грешки, а функции може да се променят или махат в следващи версии. Пази резервни копия на важните си файлове.
 
-а) да продаваш, отдаваш под наем, преотстъпваш лиценза или разпространяваш TEKSO като свой;
-б) да променяш, ребрандираш или създаваш производни продукти на TEKSO;
-в) да заобикаляш защити или проверки на лиценза;
-г) да декомпилираш или разглобяваш софтуера. Това не ограничава правата, които законът не позволява да се изключат: да направиш резервно копие; да наблюдаваш, изучаваш и тестваш как работи програмата, докато я ползваш по предназначение; да поправяш грешки, доколкото е нужно за ползването; да декомпилираш за оперативна съвместимост при условията на закона (Директива 2009/24/ЕО, чл. 5 и 6);
-д) да ползваш TEKSO в системи, в които грешка в него може да застраши живот или здраве (например авиация или животоподдържащи системи).
+4.2. **Безплатно.** Бета версиите са безплатни. Няма да искаме плащане за бета версия нито сега, нито по-късно. TEKSO не иска данни за плащане.
 
-## 5. Компоненти с отворен код
+4.3. **Без определена крайна дата.** Безплатната бета няма определена крайна дата. „Край на безплатния период“ е датата, след която спираме да издаваме нови безплатни бета версии. Ще я обявим най-малко 60 дни предварително.
 
-TEKSO ползва компоненти с отворен код. Те подлежат на собствените си лицензи (виж THIRD-PARTY-LICENSES.md), които имат предимство за съответния компонент, включително правата ти по тях.
+4.4. **Платени версии.** По-късно може да предложим платени версии на TEKSO. Цена не е определена. Цена, спомената на сайта или в документацията преди обявяването по т. 4.6, е ориентир, а не предложение и не обещание.
 
-## 6. Данни, поверителност и AI
+4.5. **Купуването винаги е твой избор.** Платената версия ще е отделен договор, който сключваш само ако решиш да я купиш. Нищо няма да се таксува без изричното ти съгласие и нищо не се таксува автоматично. Преди покупката ще получиш информацията, която законът изисква, включително цената, основните функции, съвместимостта и, когато е приложимо, правото ти на отказ.
 
-6.1. TEKSO работи локално, без акаунт и без облак. Не получаваме файловете ти или данни за теб и не събираме данни за използването. Приложението може да проверява в GitHub за по-нова версия и да я сваля; не праща файлове и данни за теб, макар че GitHub, както при всяка заявка към сайт, вижда IP адреса ти. Нова версия се инсталира само когато ти избереш. Автоматичната проверка може да се изключи.
+4.6. **Обявяване.** Ще обявим цената и основните условия на платена версия най-малко 30 дни преди да може да се купи. Края на безплатния период, цената и промените в споразумението обявяваме в бележките към изданията в публичното хранилище на TEKSO в GitHub и на tekso.app, а от версията, която съдържа промяната, и в приложението.
 
-6.2. Можеш по желание да свържеш AI асистент (например Claude) през MCP. Това е твой избор. Съдържанието, което му даваш, се обработва от неговия доставчик по неговите условия и политика за поверителност. Ние не контролираме този доставчик и не отговаряме за услугата му.
+4.7. **Версиите, които вече имаш.** Инсталирана бета версия остава безплатна. В нея няма срок на действие и тя не спира да работи, защото безплатният период е свършил или се е появила платена версия. Можеш да продължиш да я ползваш по това споразумение. Не обещаваме, че ще продължи да работи с бъдещи версии на операционната ти система или че ще получава поправки.
 
-6.3. AI може да чете и, ако му разрешиш, да променя документите ти. Не е гарантирано, че промените първо се показват като предложения. Преглеждай ги. Изходът на AI може да е неточен, непълен или неподходящ. Твоя е отговорността да го провериш, преди да разчиташ на него. Не го ползвай за правни, медицински или финансови решения без проверка.
+4.8. **По-ранни версии.** След края на безплатния период последната безплатна бета версия остава за изтегляне на страницата с изданията в публичното хранилище на TEKSO, доколкото това е технически възможно за нас.
 
-6.4. Паролите и PIN кодовете се въвеждат само в прозореца на TEKSO и не се предават към AI асистента.
+## 5. Какво не е позволено
 
-6.5. Личните данни, които ни изпращаш (например имейл, когато ни пишеш, или публични съобщения в GitHub), ползваме само за отговор и поддръжка. [ПРОВЕРИ: по GDPR е нужна кратка политика за поверителност с администратор, основание и срок.]
+5.1. Без писменото ни съгласие не можеш:
 
-## 7. Електронен подпис (КЕП)
+а) да продаваш, отдаваш под наем, заемаш, преотстъпваш лиценза или по друг начин да разпространяваш TEKSO или негово копие, или да го предлагаш като услуга на други. За да споделиш TEKSO, сподели връзката към официалната страница за изтегляне;
+б) да променяш TEKSO, да махаш бележките в него, да го ребрандираш или да създаваш производни произведения от него;
+в) да заобикаляш технически мерки за защита или проверки на лиценза в TEKSO;
+г) да декомпилираш или разглобяваш TEKSO, освен доколкото позволява т. 5.2.
 
-TEKSO позволява подписване с квалифициран електронен подпис на карта. Правната сила на подписа зависи от твоя доставчик на удостоверителни услуги, картата, драйверите и валидността на сертификата, а не от TEKSO. Ние не сме доставчик на удостоверителни услуги и не даваме правни съвети. Проверявай подписаните документи, преди да ги изпратиш.
+5.2. Точка 5.1 не ограничава онова, което законът позволява без наше разрешение, по-специално по чл. 5 и 6 от Директива 2009/24/ЕО: да направиш резервно копие; да наблюдаваш, изучаваш и изпитваш как работи TEKSO, докато го ползваш по предназначение; да поправяш грешки, когато това е нужно, за да го ползваш по предназначение; да декомпилираш, за да постигнеш оперативна съвместимост, при условията на закона.
 
-## 8. Обновления и промени на софтуера
+5.3. TEKSO не е проектиран и изпитван за системи, в които грешка може да застраши живот, здраве или безопасност, например в авиацията, медицината или животоподдържащи системи. Не разчитай на него за такива цели.
 
-Можем да издаваме нови версии, включително поправки за сигурност и промени във функциите. Не гарантираме поддръжка на стари версии. Ако не инсталираш обновление, може да останеш без защитата, която то дава. [ПРОВЕРИ: когато TEKSO е платено, за потребители в ЕС важат правилата за съответствие и обновления от Директива (ЕС) 2019/770, чл. 8 и 19; при съществена неблагоприятна промяна потребителят може да прекрати безплатно.]
+## 6. Компоненти с отворен код
 
-## 9. Обратна връзка
+TEKSO съдържа компоненти с отворен код. Всеки от тях подлежи на собствения си лиценз, посочен в THIRD-PARTY-LICENSES.md, който се публикува с TEKSO. За всеки компонент собственият му лиценз има предимство пред това споразумение, включително правата, които ти дава.
 
-Ако ни изпратиш идея или забележка, даваш ни безвъзмезден, неизключителен лиценз да я ползваме без задължения към теб. Не изпращай поверителна информация.
+## 7. Твоите документи и съдържанието в TEKSO
 
-## 10. Без гаранция
+7.1. Документите ти остават твои. Не претендираме за права върху тях и не ги получаваме.
 
-10.1. Докато TEKSO е безплатно, то се предоставя „както е“ и „както е налично“. В пълния обем, който законът позволява, не даваме гаранции, изрични или подразбиращи се, включително за годност за определена цел или липса на грешки.
+7.2. Бланките в менюто „Бланки“, примерните документи и шаблоните са чернови и примери. Не са сверени с официалните източници и не са правен, данъчен или друг професионален съвет. Провери ги, преди да ги ползваш.
 
-10.2. Когато софтуерът е платен и ти си потребител, имаш законовата гаранция за съответствие и тези условия не я ограничават.
+## 8. Данни, мрежа и поверителност
 
-## 11. Ограничаване на отговорността
+8.1. TEKSO работи на твоя компютър, без акаунт, без облак и без телеметрия. Не събираме данни как го ползваш и не получаваме документите ти или данни за теб.
 
-11.1. В пълния обем, който законът позволява, не отговаряме за непреки вреди, пропуснати ползи или загуба на данни, а общата ни отговорност е до сумата, която си платил през последните 12 месеца, или до 50 EUR, ако не си плащал. [ПРОВЕРИ: сумите са примерни, по практиката на Obsidian, JetBrains и Raycast.]
+8.2. **Проверка за нова версия.** Докато автоматичната проверка е включена, а тя е включена по подразбиране, приложението при стартиране пита GitHub за малък файл с номера на последната версия. При първото стартиране не го прави, за да можеш първо да изключиш проверката. Ако има по-нова версия, приложението я сваля във фонов режим от същата страница с изданията и я проверява с подписа за обновяване на TEKSO. Инсталира се само когато избереш **Рестартирай и инсталирай**. Заявката не съдържа документи, имена на файлове, настройки, акаунт или идентификатор. Както при всяка заявка към сайт, GitHub и сървърът, към който той препраща заявката, виждат IP адреса ти и часа, по условията на GitHub. Автоматичната проверка се изключва от картата **Първи стъпки** или от **Настройки → Общи**. Тогава TEKSO проверява само когато избереш **Провери за нова версия** от менюто.
 
-11.2. Нищо в това споразумение не ограничава и не изключва отговорността ни за:
-а) умисъл или груба небрежност;
-б) смърт или телесна повреда;
-в) отговорност, която по закон не може да се ограничи или изключи, включително за вреди от дефектен продукт по Директива (ЕС) 2024/2853;
-г) правата ти като потребител.
+8.3. **Връзки.** Когато отвориш уеб връзка от TEKSO, например връзката към това споразумение, TEKSO я подава на браузъра ти.
 
-11.3. За бизнес потребители ограниченията по т. 11.1 важат в пълния допустим обем.
+8.4. **Връзка с AI асистент.** Когато разрешиш на AI асистент да работи с отворения прозорец на TEKSO, програмата на асистента на твоя компютър се свързва с TEKSO чрез локална връзка на собствения ти компютър (адрес 127.0.0.1), защитена с ключ. TEKSO не отваря тази връзка към други компютри. Какво прави асистентът после със съдържанието ти, е описано в т. 9.
 
-## 12. Прекратяване
+8.5. **Данни на компютъра ти.** TEKSO пази работни данни на компютъра ти, например копия за възстановяване на незаписана работа, история на версиите, настройки и чернови на бланки. TEKSO не криптира тези данни, а в тях може да има лични данни от документите ти. Деинсталирането не ги маха непременно. Пази устройството си. Къде се пазят данните и как се трият е описано на страницата за поверителност в документацията на TEKSO (`docs/bg/privacy.md`).
 
-Можеш да прекратиш споразумението по всяко време, като деинсталираш TEKSO. Можем да го прекратим, ако нарушиш т. 4, като те уведомим. След прекратяване деинсталираш програмата и изтриваш копията. Т. 4, 9, 11, 13 и 15 остават в сила.
+8.6. **Когато ни пишеш.** Ако ни пишеш по имейл или през GitHub, ползваме съобщението и данните ти за връзка само за да ти отговорим и да ти помогнем и ги пазим само докато е нужно за това. Съобщенията в GitHub са публични и подлежат и на условията на GitHub. Не изпращай поверителни документи. Имаш правата по Общия регламент относно защитата на данните (ЕС) 2016/679, включително достъп, поправка и изтриване, и можеш да подадеш жалба до надзорен орган за защита на данните; в България това е Комисията за защита на личните данни.
 
-## 13. Права на потребителите, приложимо право и съд
+## 9. AI асистенти
 
-13.1. Ако си потребител, това споразумение не ти отнема правата по императивното право на държавата, в която обичайно живееш, независимо от приложимото право по т. 13.2. Клауза, която не може да се приложи спрямо теб, не се прилага, а останалите продължават да действат.
+9.1. Свързването на AI асистент (например Claude) през MCP е по избор. Достъпът на асистента е изключен по подразбиране и ти решаваш дали да го включиш.
 
-13.2. Приложимо право: българското, без да се засягат императивните правила за защита на потребителите по т. 13.1.
+9.2. Съдържанието, което позволиш на асистента да прочете, се изпраща от програмата на асистента към неговия доставчик и се обработва по условията и политиката за поверителност на този доставчик. Не контролираме доставчика и не отговаряме за услугата му.
 
-13.3. Съд: за потребител, който живее в ЕС, важат правилата за подсъдност по закон. Потребителят може да съди в своята държава, а ние можем да го съдим само там. За всички останали, включително бизнес потребители, е компетентен българският съд в гр. Варна.
+9.3. Когато му разрешиш, асистентът може да променя документи и да ги записва. Не е гарантирано, че промените му първо се показват като предложения; в текстовите документи можеш да поискаш проследени промени. Резултатът от AI може да е неточен, непълен или неподходящ. Провери го, преди да разчиташ на него, особено по правни, медицински, данъчни или финансови въпроси.
 
-13.4. Можеш да подадеш жалба до компетентен орган или да ползваш извънсъдебно решаване на спорове, когато законът го предвижда.
+9.4. Когато TEKSO поиска парола или PIN, въвеждаш ги в собствения прозорец на TEKSO и TEKSO не ги предава на AI асистента. TEKSO не може да опази парола, която напишеш в чат с асистента, или която стои в документ или файл, до който асистентът има достъп. Не давай пароли на асистента.
 
-## 14. Промени на споразумението
+## 10. Електронен подпис
 
-Можем да променяме тези условия при основателна причина, например промяна в закона, във функциите или в цената. За съществени промени ще те уведомим в приложението или на тази страница най-малко 30 дни преди да влязат в сила. Ако не си съгласен, можеш да деинсталираш преди тази дата и да прекратиш споразумението без разходи. Ако продължиш да ползваш TEKSO след това, приемаш промените.
+TEKSO позволява подписване на PDF с квалифициран електронен подпис на смарт карта или със сертификат от файл с ключ, който не е непременно квалифициран. Правната сила на подписа зависи от доставчика ти на удостоверителни услуги, картата, драйверите ѝ и валидността на сертификата, а не от TEKSO. Не сме доставчик на удостоверителни услуги и не даваме правни съвети. Проверявай подписаните документи, преди да ги изпратиш.
 
-## 15. Общи разпоредби
+## 11. Обновления, поддръжка и сигурност
 
-а) Ако някоя клауза е недействителна, останалите остават в сила.
-б) Това е цялото споразумение между нас за TEKSO.
-в) Можем да прехвърлим правата си на правоприемник. Ти не можеш да прехвърляш своите без наше съгласие.
+11.1. Може да издаваме нови версии с поправки, поправки за сигурност и променени функции. По време на бетата не сме длъжни да издаваме обновления, да поддържаме по-стари версии или да даваме поддръжка. Ако не инсталираш обновление, може да останеш без поправките в него.
+
+11.2. Обновление се инсталира само когато избереш да го инсталираш, както е описано в т. 8.2, или когато сам инсталираш нова версия.
+
+11.3. Проблеми със сигурността съобщавай на security@tekso.app.
+
+## 12. Обратна връзка
+
+Ако ни изпратиш идеи или забележки за TEKSO, позволяваш ни да ги ползваме свободно и без задължения към теб. Това не ни дава права върху документите ти. Не изпращай поверителна информация.
+
+## 13. Без гаранция за безплатната бета
+
+13.1. Безплатната бета се предоставя „както е“ и „както е налична“, без заплащане. В най-пълния обем, който законът позволява, не даваме гаранции, изрични или подразбиращи се, включително че TEKSO е без грешки, годен за определена цел или съвместим с друг софтуер и файлови формати.
+
+13.2. Точка 13.1 не ограничава гаранциите или правата, които законът ти дава и които не могат да се изключат, особено като потребител. За платена версия важат законовите права за съответствие.
+
+## 14. Отговорност
+
+14.1. Нищо в това споразумение не ограничава и не изключва отговорността ни:
+
+а) за умисъл или груба небрежност;
+б) за смърт или телесна повреда;
+в) по правилата за отговорност за дефектни продукти или друга отговорност, която по закон не може да се ограничи или изключи;
+г) по начин, който би намалил задължителните ти права като потребител.
+
+14.2. Извън тези случаи и в най-пълния обем, който законът позволява, не отговаряме за непреки или последващи вреди, пропуснати ползи или загуба на данни, която редовните резервни копия биха предотвратили. В тези случаи общата ни отговорност е до сумата, която си ни платил за TEKSO през 12-те месеца преди събитието, или до 50 EUR, ако не си плащал нищо.
+
+## 15. Прекратяване
+
+15.1. Можеш да спреш да ползваш TEKSO по всяко време и да прекратиш споразумението, като го деинсталираш.
+
+15.2. Ако съществено нарушиш т. 5, лицензът ти се прекратява. След прекратяването спри да ползваш TEKSO и изтрий копията си.
+
+15.3. Точки 5, 6, 12, 13, 14, 17 и 18 продължават да важат и след прекратяване на споразумението.
+
+## 16. Промени на споразумението
+
+16.1. Може да променяме споразумението при основателна причина, например промяна в закона, във функциите на TEKSO или въвеждане на платени версии. Обявяваме промените, както е описано в т. 4.6.
+
+16.2. Промяна, която е в твой ущърб, влиза в сила не по-рано от 30 дни след обявяването ѝ, освен ако законът изисква по-рано.
+
+16.3. Промяната се прилага за версиите, издадени след влизането ѝ в сила. За версия, която вече имаш, продължават да важат условията, които си приел за нея, освен ако приемеш новите условия, например с избора **Приемам**, когато приложението ти ги покаже, или промяната се изисква от закона. Промяна никога не прави инсталирана бета версия платена.
+
+16.4. Ако нова версия идва с променени условия, приложението ти ги показва при следващото стартиране и иска съгласието ти. Ако не ги приемеш, можеш да излезеш и да инсталираш по-ранна версия от страницата с изданията.
+
+## 17. Права на потребителите, приложимо право и съд
+
+17.1. Към споразумението се прилага българското право. Ако си потребител, този избор не те лишава от защитата на императивните правила на правото на държавата, в която обичайно живееш.
+
+17.2. Ако си потребител и живееш в Европейския съюз, можеш да предявиш иск пред съдилищата в държавата, в която живееш, а ние можем да предявим иск срещу теб само там. Във всички останали случаи компетентен е българският съд в гр. Варна.
+
+17.3. Можеш също да подадеш жалба до компетентен орган за защита на потребителите или да се обърнеш към орган за алтернативно решаване на спорове, когато законът го предвижда.
+
+## 18. Общи разпоредби
+
+а) Ако някоя разпоредба на споразумението е недействителна или не може да се приложи спрямо теб, останалите разпоредби остават в сила.
+б) Това споразумение заедно с лицензите с отворен код по т. 6 е цялото споразумение между теб и нас за безплатната бета на TEKSO.
+в) Може да прехвърлим споразумението на правоприемник, който продължава TEKSO, например дружество, което го поеме, ако правата ти по него не се намаляват. Ти не можеш да прехвърляш правата си без наше съгласие.
 г) Ако не упражним някое право, това не е отказ от него.
 
-## 16. Език
+## 19. Език
 
-Споразумението е на английски и български. При разминаване надделява английският текст, освен ако правото на държавата на потребителя изисква друго. [ПРОВЕРИ: за потребители в България може законът да изисква информацията и на български; затова българският текст остава пълен.]
+Споразумението се публикува на английски и български. Ако двата текста се различават, надделява английският. Ако си потребител, важи текстът, който е по-благоприятен за теб.
 
-## 17. Контакт
+## 20. Контакт
 
-hello@tekso.app
+hello@tekso.app. Проблеми със сигурността: security@tekso.app.

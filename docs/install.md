@@ -2,7 +2,7 @@
 
 [Български](bg/install.md) · [Docs index](README.md)
 
-TEKSO 0.9.2 Preview runs on macOS 12 or later (Apple Silicon; an Intel build is not available yet) and Windows 10 or later (64-bit).
+TEKSO is in beta and runs on macOS 12 or later (Apple Silicon; an Intel build is not available yet) and Windows 10 or later (64-bit).
 
 ## 1. Download
 
@@ -31,9 +31,7 @@ Get-FileHash $env:USERPROFILE\Downloads\<file-name> -Algorithm SHA256
 
 **macOS:** open the downloaded `.dmg` file and drag **TEKSO** into the **Applications** folder in the window that opens. Then eject the disk image.
 
-**Windows:** two installers are offered.
-
-- The **.exe** installer installs for your user only. It does not need administrator rights.
+**Windows:** run the **.exe** installer. It installs for your user only and does not need administrator rights.
 
 ## 4. First launch of an unsigned app
 
@@ -53,7 +51,7 @@ The beta installers are not code-signed, so your system asks once.
 
 ## 5. License agreement
 
-On first start TEKSO shows a short license agreement. Click **I agree** to continue, or **Quit** to close the app. The full text is in [EULA.md](../EULA.md).
+On first start TEKSO shows a short license agreement. Click **I agree** to continue, or **Quit TEKSO** to close the app. The full text is in [EULA.md](../EULA.md).
 
 ## Update
 
