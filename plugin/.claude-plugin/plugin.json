@@ -1,0 +1,23 @@
+{
+  "name": "tekso",
+  "displayName": "TEKSO",
+  "version": "0.1.0",
+  "description": "Create, read and edit documents, spreadsheets, presentations and PDF files on your own computer with the TEKSO office suite.",
+  "author": { "name": "TEKSO", "url": "https://tekso.app" },
+  "homepage": "https://tekso.app",
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": ["office", "docx", "xlsx", "pptx", "pdf"],
+  "userConfig": {
+    "folders": {
+      "type": "string",
+      "title": "Allowed folders",
+      "description": "Folders TEKSO may read and write, separated by : (on Windows ;). Empty means Documents, Downloads and Desktop."
+    },
+    "read_only": {
+      "type": "boolean",
+      "title": "Read only",
+      "description": "When on, nothing can be saved.",
+      "default": true
+    }
+  }
+}

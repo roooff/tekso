@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "tekso": {
+      "command": "node",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/launch.js"],
+      "env": {
+        "TEKSO_MCP_ROOTS": "${user_config.folders}",
+        "TEKSO_MCP_READONLY": "${user_config.read_only}"
+      }
+    }
+  }
+}

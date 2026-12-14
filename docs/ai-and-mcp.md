@@ -29,6 +29,22 @@ Claude Desktop also offers eight ready requests: presentation, chart from a spre
 
 **B. The documents open in TEKSO.** Install the same `.mcpb` package and turn on **Work in the open TEKSO window** in its settings in Claude Desktop. Then, in TEKSO, turn on **Allow Claude access** as above (and add folders in **Settings > Claude** if Claude should open files itself). You and the assistant then work on the same open document, with one shared Undo. Its changes are applied directly and it can save them; the package's Read only setting does not apply here, so turn on **Claude read-only (cannot write files)** in the Claude panel if it must not save. TEKSO must be open while you work this way.
 
+**C. The installed app as the server (from 0.9.8).** For Claude Code and other MCP clients, start the app with `--mcp`. No window opens. On Windows the program is `%LOCALAPPDATA%\TEKSO\TEKSO.exe`.
+
+```json
+{
+  "mcpServers": {
+    "tekso": {
+      "command": "/Applications/TEKSO.app/Contents/MacOS/TEKSO",
+      "args": ["--mcp"],
+      "env": { "TEKSO_MCP_ROOTS": "/Users/NAME/Documents", "TEKSO_MCP_READONLY": "true" }
+    }
+  }
+}
+```
+
+`TEKSO_MCP_ROOTS` lists the folders the assistant may reach, separated by `:` (by `;` on Windows). Remove `TEKSO_MCP_READONLY` only if the assistant should save changes. The [plugin for Claude](../plugin/README.md) does this setup for you.
+
 ## What the assistant can change
 
 When it is allowed to write, the assistant changes documents directly; changes are not guaranteed to be shown as proposals first. Always check what it changed: AI can be wrong. Keep a copy of important files.
