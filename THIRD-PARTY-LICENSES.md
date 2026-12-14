@@ -24,10 +24,17 @@ Hyphenation uses the `hypher` library with patterns from the tex-hyphen project 
 
 Сричкопренасянето ползва библиотеката `hypher` с модели от проекта tex-hyphen за български (Copyright (C) 2000, 2004, 2017 Anton Zinoviev), английски, немски, френски, руски, украински, испански и италиански, всеки под своя лиценз. Файлът NOTICE на hypher е даден дословно в края на този документ.
 
+## Bulgarian spelling dictionary / Български речник за правопис
+
+The spell checker uses the `OOo-spell-bg` 4.3 dictionary of the BG Office project (http://bgoffice.sourceforge.net/), Copyright (C) 2001-2010 Radostin Radnev. The package is offered under GPL 2 or later, LGPL 2.1 or later, or MPL 1.1; TEKSO distributes it under the Mozilla Public License 1.1 (https://www.mozilla.org/MPL/1.1/). The source form (`bg_BG.dic` and `bg_BG.aff`, unmodified) is included in the app and in the Claude Desktop package, in the folder `dictionaries/bg_BG`, together with the license text; the original is at https://sourceforge.net/projects/bgoffice/files/OpenOffice.org%20Spell%20BG/4.3/
+
+Проверката на правописа ползва речника `OOo-spell-bg` 4.3 на проекта BG Office (http://bgoffice.sourceforge.net/), Copyright (C) 2001-2010 Radostin Radnev. Пакетът е под GPL 2 или по-нова, LGPL 2.1 или по-нова, или MPL 1.1; TEKSO го разпространява под Mozilla Public License 1.1 (https://www.mozilla.org/MPL/1.1/). Изходният вид (`bg_BG.dic` и `bg_BG.aff`, непроменени) е включен в приложението и в пакета за Claude Desktop, в папката `dictionaries/bg_BG`, заедно с текста на лиценза; оригиналът е на https://sourceforge.net/projects/bgoffice/files/OpenOffice.org%20Spell%20BG/4.3/
+
 ## Icons and text recognition models / Икони и модели за разпознаване на текст
 
-- Lucide icons (lucide-static 1.66.0), ISC License, Copyright (c) 2026 Lucide Icons and Contributors. Some icons are derived from the Feather project, MIT License, Copyright (c) 2013-present Cole Bemis.
+- Lucide icons (version 1.66.0; used in the interface and as icons you can insert into slides), ISC License, Copyright (c) 2026 Lucide Icons and Contributors. Some icons are derived from the Feather project, MIT License, Copyright (c) 2013-present Cole Bemis.
 - PaddleOCR text recognition models, Apache License 2.0.
+- Typewriter sounds in Silent mode: cut and level-adjusted from "WWS Typewriter" (Erika 5, 1940) by Work With Sounds / Konrad Gutkowski, https://commons.wikimedia.org/wiki/File:WWS_Typewriter.ogg, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ ; the end-of-line bell is by _stubb, https://commons.wikimedia.org/wiki/File:406243_stubb_typewriter-ding-near-mono.wav, CC0.
 
 The full license texts are in the license file installed with the app. Пълните текстове на лицензите са във файла с лицензи, инсталиран с приложението.
 

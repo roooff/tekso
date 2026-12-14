@@ -21,9 +21,11 @@ There are two ways. Choose one.
 - **Read-only:** on by default. While it is on, the assistant cannot save or change files on disk.
 
 - **Work in the open TEKSO window:** off by default. See B below.
-- **Compact tools:** off by default. When on, Claude sees 47 core tools for text, sheets, presentations, PDF and forms. Charts, tracked changes, OCR, redaction, pictures, styles and mail merge need it off. It saves context; it is not a security restriction.
+Claude sees 47 core tools for text, sheets, presentations, PDF and forms, plus `find_tools`, `call_tool` and `call_read_tool`. Everything else, such as charts, tracked changes, OCR, redaction, pictures, styles and mail merge, is found with `find_tools` and run with `call_tool`, or with `call_read_tool` for tools that only read. This changes how much context the tool list takes, not what is allowed: the folder, Read only and the other rules apply to every call.
 
 Turn read-only off only if you want the assistant to save changes to files in that folder.
+
+Claude Desktop also offers eight ready requests: presentation, chart from a spreadsheet, fill a PDF form, review a document, certificate, parents' meeting invitation, contract from a template and manuscript review.
 
 **B. The documents open in TEKSO.** Install the same `.mcpb` package and turn on **Work in the open TEKSO window** in its settings in Claude Desktop. Then, in TEKSO, turn on **Allow Claude access** as above (and add folders in **Settings > Claude** if Claude should open files itself). You and the assistant then work on the same open document, with one shared Undo. Its changes are applied directly and it can save them; the package's Read only setting does not apply here, so turn on **Claude read-only (cannot write files)** in the Claude panel if it must not save. TEKSO must be open while you work this way.
 
@@ -32,6 +34,8 @@ Turn read-only off only if you want the assistant to save changes to files in th
 When it is allowed to write, the assistant changes documents directly; changes are not guaranteed to be shown as proposals first. Always check what it changed: AI can be wrong. Keep a copy of important files.
 
 From 0.9.3, writing to a named file that already exists needs an explicit overwrite request from the assistant. This guards against accidents; it does not stop an assistant that is allowed to write from asking for the overwrite. Turn on read-only if files must not change.
+
+From 0.9.7, a workbook that was opened or saved with a password is not saved without protection unless the assistant asks for that explicitly. An exported copy has no password.
 
 In the Claude panel you can:
 
@@ -55,6 +59,6 @@ What the assistant reads from a document you open to it, including a password-pr
 
 - **The assistant says it has no access.** Check that **Allow Claude access** is on (for option B) or that the document is inside the folder you chose (option A).
 - **It cannot save.** Read-only is on. Turn it off, or in the panel under **Claude read-only (cannot write files)**.
-- **Connection lost after restarting TEKSO.** Restart the connection in Claude Desktop (option B).
+- **Connection lost after restarting TEKSO.** From 0.9.7 the connection recovers by itself; if it does not, restart it in Claude Desktop (option B).
 - **Changed folder.** The allowed folder is chosen when the package is installed. To change it, reinstall the package and pick another folder.
 - **A password window appears.** This is expected. Enter the password there yourself, not in the chat.

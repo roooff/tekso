@@ -41,16 +41,25 @@ Not supported: opening `.epub` (export only). SYLK, DIF and XML 2003 are export 
 | You want to | TEKSO gives you |
 |---|---|
 | Write | Text documents: opens and saves `.docx` |
-| Calculate | Spreadsheets: opens and saves `.xlsx`, with formulas and charts |
-| Present | Presentations: opens and saves `.pptx` |
+| Calculate | Spreadsheets: opens and saves `.xlsx`, with formulas, charts and pivot tables |
+| Present | Presentations: opens and saves `.pptx`, with templates, elements, animations and a presenter view |
 | Open other formats | OpenDocument (`.odt`, `.ods`, `.odp`), older Word and Excel files and plain text. See "File formats" |
 | Publish | Publications and books in our own `.opub` and `.obook` formats |
-| Work with PDF | Editing and forms |
+| Work with PDF | Editing, forms and redaction |
 | Archive and accessibility | PDF/A and accessibility tagging (PDF/UA), both validated with veraPDF |
 | Sign | Qualified electronic signature (QES/КЕП) on a smart card |
 | Get help from AI | An assistant such as Claude works with your documents through MCP (the Model Context Protocol) |
 
 Runs on macOS 12+ and Windows 10+ (64-bit).
+
+## Modules
+
+Extra features are grouped in modules that you turn on and off in **Settings → Modules**. They are part of the app and work on your computer. Everything is open in the preview and there are no license keys; some modules may become paid later.
+
+- **Forms:** contracts, property offers and protocols filled in from a form. The forms are drafts, not checked against official sources.
+- **Brand style:** your logo, colors, fonts and company details applied in one action.
+- **For writers:** a novel template (A5) and **Silent mode**, a calm full writing view with the current line held in place.
+- **For teachers:** certificates, tests with an answer key, class lists with a roll call, and parents' meeting invitations, in English or Bulgarian. You check every name before anything is created.
 
 ## AI on your terms
 
@@ -74,7 +83,6 @@ Connect an AI assistant such as Claude and let it work on your documents through
 These are plans, not promises, and they have no dates.
 
 - **People:** store people and companies locally and insert their details while you type, with `/` or `@`, like code autocomplete. ID numbers never go to the AI.
-- **Templates and mail merge.**
 - **A deadline calendar.**
 - **Helpers for Bulgarian institution filings:** TEKSO prepares the file, the human signs and submits.
 - **A polished new interface** and the TEKSO visual identity.
@@ -83,7 +91,7 @@ These are plans, not promises, and they have no dates.
 
 TEKSO is **available in preview**.
 
-A paid version is planned; its price is not set yet. We will announce it at least **30 days** before it starts, and nothing will be charged without your explicit consent. An installed preview or beta version does not become paid retroactively. Details: [EULA](EULA.md), section 4.
+A paid version is planned; its price is not set yet. We will announce it at least **30 days** before it starts, and nothing will be charged without your explicit consent. An installed preview version, including the earliest ones, does not become paid retroactively. Details: [EULA](EULA.md), section 4.
 
 As a preview, the app may contain bugs. Keep backups of your important files. Compatibility with Microsoft Office is best effort, and complex documents may look different. For QES, the legal effect of a signature depends on your certificate provider, your card and the validity of your certificate. TEKSO is a tool, not legal advice.
 
@@ -91,7 +99,6 @@ As a preview, the app may contain bugs. Keep backups of your important files. Co
 
 - No real-time collaboration. This is by design: TEKSO is local.
 - No macros. They are preserved in files, but not run.
-- No live multi-monitor presenting.
 - No screen-reader support yet.
 - Arabic text in PDF/A is limited.
 
@@ -179,16 +186,25 @@ hello@tekso.app · https://tekso.app
 | Искаш да | TEKSO ти дава |
 |---|---|
 | Пишеш | Текстови документи: отваря и записва `.docx` |
-| Смяташ | Таблици: отваря и записва `.xlsx`, с формули и диаграми |
-| Представяш | Презентации: отваря и записва `.pptx` |
+| Смяташ | Таблици: отваря и записва `.xlsx`, с формули, диаграми и обобщени таблици |
+| Представяш | Презентации: отваря и записва `.pptx`, с шаблони, елементи, анимации и изглед на докладчика |
 | Отвориш други формати | OpenDocument (`.odt`, `.ods`, `.odp`), по-стари файлове на Word и Excel и чист текст. Виж «Файлови формати» |
 | Издаваш | Публикации и книги в нашите формати `.opub` и `.obook` |
-| Работиш с PDF | Редактиране и формуляри |
+| Работиш с PDF | Редактиране, формуляри и заличаване |
 | Архив и достъпност | PDF/A и тагване за достъпност (PDF/UA), и двете валидирани с veraPDF |
 | Подпишеш | Квалифициран електронен подпис (КЕП) от смарт карта |
 | Ползваш AI | Асистент като Claude работи с документите ти през MCP (Model Context Protocol) |
 
 Работи на macOS 12+ и Windows 10+ (64-битов).
+
+## Модули
+
+Допълнителните функции са събрани в модули, които включваш и изключваш от **Настройки → Модули**. Те са част от приложението и работят на твоя компютър. В preview всичко е отворено и няма лицензни ключове; някои модули по-късно може да станат платени.
+
+- **Бланки:** договори, оферти за имоти и протоколи, попълвани от формуляр. Бланките са чернови и не са сверени с официални източници.
+- **Фирмен стил:** твоето лого, цветове, шрифтове и фирмени данни, приложени с едно действие.
+- **За писатели:** шаблон за роман (A5) и **Тих режим**, спокоен изглед за писане, в който редът, на който пишеш, стои на едно място.
+- **За учители:** грамоти, контролни с ключ, списъци на класа с проверка на отсъствията и покани за родителска среща, на английски или български. Проверяваш всяко име, преди да се създаде нещо.
 
 ## AI при твоите условия
 
@@ -212,7 +228,6 @@ hello@tekso.app · https://tekso.app
 Това са планове, не обещания, и нямат срокове.
 
 - **Хора:** пази локално хора и фирми и вмъквай данните им, докато пишеш, с `/` или `@`, като автодописване в код. ЕГН и номера на документи никога не отиват към AI.
-- **Шаблони и сливане на кореспонденция.**
 - **Календар на сроковете.**
 - **Помощници за подаване към български институции:** TEKSO подготвя файла, човекът подписва и подава.
 - **Изчистен нов интерфейс** и визуалната идентичност на TEKSO.
@@ -221,7 +236,7 @@ hello@tekso.app · https://tekso.app
 
 TEKSO е **наличен в preview**.
 
-Планираме платена версия; цената ѝ още не е определена. Ще я обявим най-малко **30 дни** преди да започне и няма да се таксува нищо без твоето изрично съгласие. Инсталирана предварителна или бета версия не става платена със задна дата. Подробности: [EULA](EULA.md), т. 4.
+Планираме платена версия; цената ѝ още не е определена. Ще я обявим най-малко **30 дни** преди да започне и няма да се таксува нищо без твоето изрично съгласие. Инсталирана предварителна версия, включително най-ранните, не става платена със задна дата. Подробности: [EULA](EULA.md), т. 4.
 
 Като предварителна версия, приложението може да съдържа грешки. Прави си копия на важните файлове. Съвместимостта с Microsoft Office е по най-добро усилие и сложни документи може да изглеждат различно. При КЕП правната сила на подписа зависи от твоя удостоверител, картата и валидността на сертификата. TEKSO е инструмент, не правен съвет.
 
@@ -229,7 +244,6 @@ TEKSO е **наличен в preview**.
 
 - Няма съвместна работа в реално време. Това е нарочно: TEKSO е локално.
 - Няма макроси. Запазват се във файловете, но не се изпълняват.
-- Няма презентиране на живо на няколко монитора.
 - Още няма поддръжка за екранни четци.
 - Арабският текст в PDF/A е ограничен.
 

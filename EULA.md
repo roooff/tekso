@@ -1,6 +1,6 @@
 # TEKSO End User License Agreement (preview)
 
-Version: preview-3. Effective date: the release date of TEKSO 0.9.5, the first version that contains it. It replaces version beta-2.
+Version: preview-4. Effective date: the release date of TEKSO 0.9.7, the first version that contains it. It replaces version preview-3.
 
 [Български текст](#лицензионно-споразумение-за-краен-потребител-на-tekso-preview) · Which text prevails: section 19.
 
@@ -36,7 +36,7 @@ Version: preview-3. Effective date: the release date of TEKSO 0.9.5, the first v
 
 4.2. **No charge.** Preview versions are free of charge. We will not ask for payment for a preview version, now or later. TEKSO does not ask for payment details.
 
-4.3. **End of the free period.** The "end of the free period" means the date after which we stop publishing new free preview versions. We will announce it at least 60 days in advance. A paid version may be offered before that date, as set out in 4.6. The changes to this section compared with version beta-2 take effect 30 days after the release date of TEKSO 0.9.5. Until then, the free period has no fixed end date and the previous sentence does not apply.
+4.3. **End of the free period.** The "end of the free period" means the date after which we stop publishing new free preview versions. We will announce it at least 60 days in advance. A paid version may be offered before that date, as set out in 4.6. The changes to this section compared with version beta-2 take effect 30 days after the release date of TEKSO 0.9.5. Until then, the free period has no fixed end date and the sentence "A paid version may be offered before that date" does not apply.
 
 4.4. **Paid versions.** We may later offer paid versions of TEKSO. No price has been set. Any price mentioned on the website or in documentation before the announcement in section 4.6 is an estimate, not an offer and not a promise.
 
@@ -71,23 +71,27 @@ TEKSO contains open-source components. Each is subject to its own license, liste
 
 7.2. The forms in the Forms menu, the sample documents and the templates are drafts and examples. They have not been checked against official sources and are not legal, tax or other professional advice. Check them before you use them.
 
+7.3. Text recognized from pictures and scans, and values filled in from a table or a picture, may be wrong or incomplete. Check them, in particular names and numbers, before you rely on them.
+
+7.4. If your documents contain personal data of other people, for example names of students or copies of identity cards, you are responsible for processing it lawfully.
+
 ## 8. Data, network and privacy
 
-8.1. TEKSO works on your computer, with no account, no cloud and no telemetry. We do not collect data about how you use it and do not receive your documents or data about you.
+8.1. TEKSO works on your computer, with no account, no cloud and no telemetry. TEKSO does not collect data about how you use it and does not send us your documents or data about you. We receive only what you send us yourself (section 8.6).
 
-8.2. **Check for new versions.** While the automatic check is on, which is the default, the app asks GitHub at start for a small file with the number of the latest version. It does not do this on the very first start, so you can turn the check off first. If a newer version exists, the app downloads it in the background from the same releases page and checks it against the TEKSO update signature. It is installed only when you choose **Restart and install**. The request contains no documents, file names, settings, account or identifier. As with any web request, GitHub, and the server it forwards the request to, see your IP address and the time, under GitHub's terms. You can turn the automatic check off on the **Getting started** card or in **Settings → General**. Then TEKSO checks only when you choose **Check for updates** in the menu.
+8.2. **Check for new versions.** While the automatic check is on, which is the default, the app asks GitHub at start for a small file with the number of the latest version. It does not do this on the very first start, so you can turn the check off first. If a newer version exists, the app downloads it in the background from the same releases page and checks it against the TEKSO update signature. It is installed only when you choose **Restart and install**. The request contains no documents, file names, settings, account or identifier. As with any web request, GitHub, and the server it forwards the request to, see your IP address, the time and the name and version of the update component, under GitHub's terms. GitHub counts downloads from the releases page; the counts do not tell us who you are. You can turn the automatic check off on the **Getting started** card or in **Settings → General**. Then TEKSO checks only when you choose **Check for updates** in the menu.
 
 8.3. **Links.** When you open a web link from TEKSO, for example the link to this agreement, TEKSO passes it to your web browser.
 
 8.4. **Connection to an AI assistant.** When you allow an AI assistant to work with the open TEKSO window, the assistant's software on your computer connects to TEKSO through a local connection on your own computer (address 127.0.0.1), protected with a key. TEKSO does not open this connection to other computers. What the assistant then does with your content is described in section 9.
 
-8.5. **Data on your computer.** TEKSO keeps working data on your computer, such as recovery copies of unsaved work, version history, settings and drafts of forms. TEKSO does not encrypt this data, and it may contain personal data from your documents. Uninstalling does not necessarily remove it. Protect your device. Where the data is kept and how to delete it is described on the privacy page in the TEKSO documentation (`docs/privacy.md`).
+8.5. **Data on your computer.** TEKSO keeps working data on your computer, such as recovery copies of unsaved work, version history, settings, drafts of forms the forms you save as your own, and the class lists and attendance records you create. TEKSO does not encrypt this data, and it may contain personal data from your documents. Uninstalling does not necessarily remove it. Protect your device. Where the data is kept and how to delete it is described on the privacy page in the TEKSO documentation (`docs/privacy.md`).
 
 8.6. **When you contact us.** If you write to us by email or through GitHub, we use your message and contact details only to reply and to support you, and we keep them only as long as needed for that. Messages on GitHub are public and also subject to GitHub's terms. Do not send confidential documents. You have the rights the General Data Protection Regulation (EU) 2016/679 gives you, including access, correction and erasure, and you may complain to a data protection supervisory authority; in Bulgaria this is the Commission for Personal Data Protection.
 
 ## 9. AI assistants
 
-9.1. Connecting an AI assistant (for example Claude) through MCP is optional. Access for the assistant is off by default, and you decide whether to turn it on.
+9.1. Connecting an AI assistant (for example Claude) through MCP is optional, and you decide whether to set it up. In the TEKSO app, access for the assistant is off by default. The package for Claude Desktop and the MCP server started on its own give the assistant access to the folder you set for them once you install or start them, without the switch in the app. The package starts read only. The server started on its own can also save files unless you start it read only.
 
 9.2. The content you let the assistant read is sent by the assistant's software to its provider and processed under that provider's terms and privacy policy. We do not control the provider and are not responsible for its service.
 
@@ -173,7 +177,7 @@ hello@tekso.app. Security problems: security@tekso.app.
 
 # Лицензионно споразумение за краен потребител на TEKSO (preview)
 
-Версия: preview-3. В сила от датата на издаване на TEKSO 0.9.5, първата версия, която го съдържа. Заменя версия beta-2.
+Версия: preview-4. В сила от датата на издаване на TEKSO 0.9.7, първата версия, която го съдържа. Заменя версия preview-3.
 
 [English text](#tekso-end-user-license-agreement-preview) · Кой текст надделява: т. 19.
 
@@ -209,7 +213,7 @@ hello@tekso.app. Security problems: security@tekso.app.
 
 4.2. **Безплатно.** Preview версиите са безплатни. Няма да искаме плащане за preview версия нито сега, нито по-късно. TEKSO не иска данни за плащане.
 
-4.3. **Край на безплатния период.** „Край на безплатния период“ е датата, след която спираме да издаваме нови безплатни preview версии. Ще я обявим най-малко 60 дни предварително. Платена версия може да се предлага и преди тази дата, по реда на т. 4.6. Промените в тази точка спрямо версия beta-2 влизат в сила 30 дни след датата на издаване на TEKSO 0.9.5. Дотогава безплатният период няма определена крайна дата и предходното изречение не се прилага.
+4.3. **Край на безплатния период.** „Край на безплатния период“ е датата, след която спираме да издаваме нови безплатни preview версии. Ще я обявим най-малко 60 дни предварително. Платена версия може да се предлага и преди тази дата, по реда на т. 4.6. Промените в тази точка спрямо версия beta-2 влизат в сила 30 дни след датата на издаване на TEKSO 0.9.5. Дотогава безплатният период няма определена крайна дата и изречението „Платена версия може да се предлага и преди тази дата“ не се прилага.
 
 4.4. **Платени версии.** По-късно може да предложим платени версии на TEKSO. Цена не е определена. Цена, спомената на сайта или в документацията преди обявяването по т. 4.6, е ориентир, а не предложение и не обещание.
 
@@ -244,23 +248,27 @@ TEKSO съдържа компоненти с отворен код. Всеки �
 
 7.2. Бланките в менюто „Бланки“, примерните документи и шаблоните са чернови и примери. Не са сверени с официалните източници и не са правен, данъчен или друг професионален съвет. Провери ги, преди да ги ползваш.
 
+7.3. Текстът, разпознат от снимки и сканирани страници, и стойностите, попълнени от таблица или снимка, може да са грешни или непълни. Провери ги, особено имената и числата, преди да разчиташ на тях.
+
+7.4. Ако в документите ти има лични данни на други хора, например имена на ученици или копия на лични карти, ти отговаряш за законното им обработване.
+
 ## 8. Данни, мрежа и поверителност
 
-8.1. TEKSO работи на твоя компютър, без акаунт, без облак и без телеметрия. Не събираме данни как го ползваш и не получаваме документите ти или данни за теб.
+8.1. TEKSO работи на твоя компютър, без акаунт, без облак и без телеметрия. TEKSO не събира данни как го ползваш и не ни изпраща документите ти или данни за теб. Получаваме само това, което ти сам ни изпратиш (т. 8.6).
 
-8.2. **Проверка за нова версия.** Докато автоматичната проверка е включена, а тя е включена по подразбиране, приложението при стартиране пита GitHub за малък файл с номера на последната версия. При първото стартиране не го прави, за да можеш първо да изключиш проверката. Ако има по-нова версия, приложението я сваля във фонов режим от същата страница с изданията и я проверява с подписа за обновяване на TEKSO. Инсталира се само когато избереш **Рестартирай и инсталирай**. Заявката не съдържа документи, имена на файлове, настройки, акаунт или идентификатор. Както при всяка заявка към сайт, GitHub и сървърът, към който той препраща заявката, виждат IP адреса ти и часа, по условията на GitHub. Автоматичната проверка се изключва от картата **Първи стъпки** или от **Настройки → Общи**. Тогава TEKSO проверява само когато избереш **Провери за нова версия** от менюто.
+8.2. **Проверка за нова версия.** Докато автоматичната проверка е включена, а тя е включена по подразбиране, приложението при стартиране пита GitHub за малък файл с номера на последната версия. При първото стартиране не го прави, за да можеш първо да изключиш проверката. Ако има по-нова версия, приложението я сваля във фонов режим от същата страница с изданията и я проверява с подписа за обновяване на TEKSO. Инсталира се само когато избереш **Рестартирай и инсталирай**. Заявката не съдържа документи, имена на файлове, настройки, акаунт или идентификатор. Както при всяка заявка към сайт, GitHub и сървърът, към който той препраща заявката, виждат IP адреса ти, часа и името и версията на частта за обновяване, по условията на GitHub. GitHub брои изтеглянията от страницата с изданията; от броя не разбираме кой си. Автоматичната проверка се изключва от картата **Първи стъпки** или от **Настройки → Общи**. Тогава TEKSO проверява само когато избереш **Провери за нова версия** от менюто.
 
 8.3. **Връзки.** Когато отвориш уеб връзка от TEKSO, например връзката към това споразумение, TEKSO я подава на браузъра ти.
 
 8.4. **Връзка с AI асистент.** Когато разрешиш на AI асистент да работи с отворения прозорец на TEKSO, програмата на асистента на твоя компютър се свързва с TEKSO чрез локална връзка на собствения ти компютър (адрес 127.0.0.1), защитена с ключ. TEKSO не отваря тази връзка към други компютри. Какво прави асистентът после със съдържанието ти, е описано в т. 9.
 
-8.5. **Данни на компютъра ти.** TEKSO пази работни данни на компютъра ти, например копия за възстановяване на незаписана работа, история на версиите, настройки и чернови на бланки. TEKSO не криптира тези данни, а в тях може да има лични данни от документите ти. Деинсталирането не ги маха непременно. Пази устройството си. Къде се пазят данните и как се трият е описано на страницата за поверителност в документацията на TEKSO (`docs/bg/privacy.md`).
+8.5. **Данни на компютъра ти.** TEKSO пази работни данни на компютъра ти, например копия за възстановяване на незаписана работа, история на версиите, настройки, чернови на бланки бланките, които запишеш като свои, и списъците на класове и отсъствията, които създадеш. TEKSO не криптира тези данни, а в тях може да има лични данни от документите ти. Деинсталирането не ги маха непременно. Пази устройството си. Къде се пазят данните и как се трият е описано на страницата за поверителност в документацията на TEKSO (`docs/bg/privacy.md`).
 
 8.6. **Когато ни пишеш.** Ако ни пишеш по имейл или през GitHub, ползваме съобщението и данните ти за връзка само за да ти отговорим и да ти помогнем и ги пазим само докато е нужно за това. Съобщенията в GitHub са публични и подлежат и на условията на GitHub. Не изпращай поверителни документи. Имаш правата по Общия регламент относно защитата на данните (ЕС) 2016/679, включително достъп, поправка и изтриване, и можеш да подадеш жалба до надзорен орган за защита на данните; в България това е Комисията за защита на личните данни.
 
 ## 9. AI асистенти
 
-9.1. Свързването на AI асистент (например Claude) през MCP е по избор. Достъпът на асистента е изключен по подразбиране и ти решаваш дали да го включиш.
+9.1. Свързването на AI асистент (например Claude) през MCP е по избор и ти решаваш дали да го настроиш. В приложението TEKSO достъпът на асистента е изключен по подразбиране. Пакетът за Claude Desktop и самостоятелно пуснатият MCP сървър дават на асистента достъп до папката, която си им задал, щом ги инсталираш или пуснеш, без превключвателя в приложението. Пакетът тръгва само за четене. Самостоятелно пуснатият сървър може и да записва файлове, освен ако не го пуснеш само за четене.
 
 9.2. Съдържанието, което позволиш на асистента да прочете, се изпраща от програмата на асистента към неговия доставчик и се обработва по условията и политиката за поверителност на този доставчик. Не контролираме доставчика и не отговаряме за услугата му.
 

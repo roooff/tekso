@@ -16,7 +16,7 @@ TEKSO has no account, no cloud and no telemetry. We do not receive your document
 
 ## Connection to an AI assistant
 
-Connecting an AI assistant is optional and access is off by default. When you allow an assistant to work with the open TEKSO window, its software on your computer connects to TEKSO through a local connection on your own computer (address 127.0.0.1), protected with a key. TEKSO does not open this connection to other computers. What the assistant reads is sent by its software to its provider.
+Connecting an AI assistant is optional. In the TEKSO app, access is off by default. The package for Claude Desktop and the standalone server work on the folder you set for them once you install or start them: the package starts read only, the standalone server can also save unless started read only. When you allow an assistant to work with the open TEKSO window, its software on your computer connects to TEKSO through a local connection on your own computer (address 127.0.0.1), protected with a key. TEKSO does not open this connection to other computers. What the assistant reads is sent by its software to its provider.
 
 ## Where your data lives
 
@@ -24,9 +24,12 @@ Connecting an AI assistant is optional and access is off by default. When you al
 - **Version history:** files named `<document>.tekso-versions` next to your documents.
 - **Recovery copies and TEKSO data:** the folder `~/.tekso` on macOS, and `%APPDATA%\TEKSO` on Windows.
 - **Settings:** stored on your computer by the app (such as theme and language).
+- **Your own forms:** documents you save under **My forms**, with everything written in them.
+- **Text recognition and teacher documents:** pictures and scans are read on your computer and nothing is uploaded. In the **Documents** part of the Teacher window TEKSO does not save the names you enter and drops them when the window closes (class lists under **My classes** are saved, see below). The documents you create from it are ordinary documents, so recovery copies and version history apply to them.
+- **Class lists and attendance (For teachers module, My classes):** class names, student names, numbers and absences are kept in the `teacher` subfolder of the TEKSO data folder until you delete them (**Delete all class data** removes them). They are not sent anywhere. You and your school are responsible for this data.
 - **Template drafts:** in versions with form templates, what you type into a template is kept as a draft in the app folders listed below. It may contain personal data. A draft is removed when you create the document from it. From 0.9.3, fields for ID numbers and passport numbers are not written to disk with the draft.
 
-TEKSO does not encrypt this data (recovery copies, version history, settings, drafts), and it may contain personal data from your documents. Uninstalling does not necessarily remove it. Protect your device.
+TEKSO does not encrypt this data (recovery copies, version history, settings, drafts, class lists and attendance records), and it may contain personal data from your documents. Uninstalling does not necessarily remove it. Protect your device.
 
 ## Delete your data
 
