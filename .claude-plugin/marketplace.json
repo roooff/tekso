@@ -25,12 +25,6 @@
       "source": "./plugin-legal",
       "description": "Skills for legal drafts in TEKSO: contracts from blank forms, redline review, clause checklists, PDF form filling and redaction before sending. Everything is a DRAFT for a person to check. Needs the TEKSO plugin.",
       "homepage": "https://tekso.app"
-    },
-    {
-      "name": "tekso-lawyers",
-      "source": "./plugin-lawyers",
-      "description": "Skills for lawyers in TEKSO: case inventory, chronology, parties and evidence, deadlines, risk notes, drafts from library blanks, counterparty contract review and anonymized copies. Everything is a DRAFT for the lawyer to check. Needs the TEKSO plugin.",
-      "homepage": "https://tekso.app"
     }
   ]
 }

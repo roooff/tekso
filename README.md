@@ -61,9 +61,8 @@ If you use Claude Desktop or Claude Code, this repository is also a plugin marke
 | `tekso` | The base plugin: documents, spreadsheets, presentations and PDF through TEKSO. Blanks, mail merge, tracked-changes review, PDF forms |
 | `tekso-writers` | Writers: manuscript setup, tracked line edits, continuity checks, progress reports, book export |
 | `tekso-legal` | Legal drafts: contracts from blank forms, redline review, clause checklists, redaction before sending |
-| `tekso-lawyers` | Lawyers: case inventory, chronology, parties and evidence, deadlines, risk notes, drafts, anonymized copies. The lawyer decides; nothing here is legal advice |
 
-The three skill plugins need the base `tekso` plugin. Install steps are in [plugin/README.md](plugin/README.md). Available in preview.
+The skill plugins need the base `tekso` plugin. Install steps are in [plugin/README.md](plugin/README.md). Available in preview.
 
 ## Modules
 
