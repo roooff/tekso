@@ -1,0 +1,10 @@
+{
+  "name": "tekso-writers",
+  "displayName": "TEKSO for Writers",
+  "version": "0.1.0",
+  "description": "Skills for writers working in TEKSO: manuscript setup, tracked line edits, continuity checks, progress reports and book export. Needs the TEKSO plugin.",
+  "author": { "name": "TEKSO", "url": "https://tekso.app" },
+  "homepage": "https://tekso.app",
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": ["writing", "manuscript", "novel", "editing", "docx", "epub"]
+}

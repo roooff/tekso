@@ -52,6 +52,19 @@ Not supported: opening `.epub` (export only). SYLK, DIF and XML 2003 are export 
 
 Runs on macOS 12+ and Windows 10+ (64-bit).
 
+## Plugins for Claude
+
+If you use Claude Desktop or Claude Code, this repository is also a plugin marketplace. The plugins add ready-made skills that work with your documents on your own computer. Everything they produce is a draft for a person to check.
+
+| Plugin | For |
+|---|---|
+| `tekso` | The base plugin: documents, spreadsheets, presentations and PDF through TEKSO. Blanks, mail merge, tracked-changes review, PDF forms |
+| `tekso-writers` | Writers: manuscript setup, tracked line edits, continuity checks, progress reports, book export |
+| `tekso-legal` | Legal drafts: contracts from blank forms, redline review, clause checklists, redaction before sending |
+| `tekso-lawyers` | Lawyers: case inventory, chronology, parties and evidence, deadlines, risk notes, drafts, anonymized copies. The lawyer decides; nothing here is legal advice |
+
+The three skill plugins need the base `tekso` plugin. Install steps are in [plugin/README.md](plugin/README.md). Available in preview.
+
 ## Modules
 
 Extra features are grouped in modules that you turn on and off in **Settings → Modules**. They are part of the app and work on your computer. Everything is open in the preview and there are no license keys; some modules may become paid later.

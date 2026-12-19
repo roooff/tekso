@@ -1,0 +1,1 @@
+PDF opened for reading.

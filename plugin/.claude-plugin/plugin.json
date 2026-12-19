@@ -1,7 +1,7 @@
 {
   "name": "tekso",
   "displayName": "TEKSO",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Create, read and edit documents, spreadsheets, presentations and PDF files on your own computer with the TEKSO office suite.",
   "author": { "name": "TEKSO", "url": "https://tekso.app" },
   "homepage": "https://tekso.app",

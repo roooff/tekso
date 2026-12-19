@@ -11,6 +11,17 @@ TEKSO 0.9.8 or newer, installed from https://tekso.app (macOS on Apple silicon, 
 - **Allowed folders**: TEKSO cannot touch files outside them. By default: Documents, Downloads and Desktop.
 - **Read only**: on by default. Turn it off to let Claude save files.
 
+## Skills
+
+The plugin includes four skills that Claude uses when your request fits them:
+
+- **blanks**: fill a ready blank from the TEKSO library. Missing data is asked for, never invented.
+- **mail-merge**: one letter, envelope or PDF per record from a template and a table.
+- **tracked-changes-review**: list tracked changes, compare two versions, suggest edits as tracked changes.
+- **pdf-forms**: read, detect and fill PDF form fields, one form or one per table row.
+
+Saving needs the **Read only** setting turned off. Results are drafts for you to check.
+
 ## Privacy
 
 The server runs on your computer and sends nothing over the network. What Claude reads through it becomes part of your conversation with Claude, like any other file you share. TEKSO cannot sign documents through this plugin, and passwords are never asked for in the chat.
