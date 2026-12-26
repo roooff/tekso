@@ -33,18 +33,15 @@ Get-FileHash $env:USERPROFILE\Downloads\<file-name> -Algorithm SHA256
 
 **Windows:** run the **.exe** installer. It installs for your user only and does not need administrator rights.
 
-## 4. First launch of an unsigned app
-
-The preview installers are not code-signed, so your system asks once.
+## 4. First launch
 
 **macOS**
 
-1. Open TEKSO. When macOS says it cannot verify the developer, click **Done**.
-2. Open **System Settings → Privacy & Security**.
-3. Scroll down and click **Open Anyway** next to TEKSO.
-4. Confirm once more. From then on it opens normally.
+From version 0.9.15 TEKSO is signed and notarized by Apple, so it opens like any other app. If macOS says it was downloaded from the internet, click **Open**.
 
 **Windows**
+
+The Windows installer is not code-signed, so Windows asks once.
 
 1. When the blue **Windows protected your PC** window appears, click **More info**.
 2. Click **Run anyway**.
@@ -57,7 +54,7 @@ On first start TEKSO shows a short license agreement. Click **I agree** to conti
 
 At start TEKSO checks GitHub for a newer version (see [Privacy](privacy.md#what-leaves-your-computer); you can turn this off). If there is one, it is downloaded in the background and a small panel offers **Restart and install**. Nothing is installed until you click it, and unsaved documents must be saved first. You can also choose **Check for updates** in the menu.
 
-The downloaded package is checked against TEKSO's update signature before it is installed. This signature is not an Apple or Microsoft code signature: the app is still unsigned in their sense.
+The downloaded package is checked against TEKSO's update signature before it is installed. This signature is separate from a code signature: the Mac app is also signed and notarized by Apple, while the Windows installer has no Microsoft code signature.
 
 - **macOS:** TEKSO can only update itself when it runs from a normal folder such as **Applications**. If it runs from the disk image or macOS runs it from a temporary copy, move it to **Applications** with Finder and open it again.
 - **Windows:** the installer runs with a progress bar and reopens TEKSO. Windows may ask again whether to run an unrecognised app.

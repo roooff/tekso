@@ -21,7 +21,7 @@ There are two ways. Choose one.
 - **Read-only:** on by default. While it is on, the assistant cannot save or change files on disk.
 
 - **Work in the open TEKSO window:** off by default. See B below.
-Claude sees 47 core tools for text, sheets, presentations, PDF and forms, plus `find_tools`, `call_tool` and `call_read_tool`. Everything else, such as charts, tracked changes, OCR, redaction, pictures, styles and mail merge, is found with `find_tools` and run with `call_tool`, or with `call_read_tool` for tools that only read. This changes how much context the tool list takes, not what is allowed: the folder, Read only and the other rules apply to every call.
+Claude sees 49 core tools for text, sheets, presentations, PDF and forms, plus `find_tools`, `call_tool` and `call_read_tool`. Everything else, such as charts, tracked changes, OCR, redaction, pictures, styles and mail merge, is found with `find_tools` and run with `call_tool`, or with `call_read_tool` for tools that only read. This changes how much context the tool list takes, not what is allowed: the folder, Read only and the other rules apply to every call.
 
 Turn read-only off only if you want the assistant to save changes to files in that folder.
 

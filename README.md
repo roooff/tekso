@@ -120,14 +120,13 @@ Installers (Windows and macOS) are in the **Releases** section of this page.
 
 - System requirements: Windows 10 or later (64-bit), macOS 12 or later.
 - Checksums (SHA-256): published with each release.
-- Preview installers are **not code-signed**. Windows SmartScreen and macOS Gatekeeper may show a warning on first launch.
+- From version 0.9.15 the Mac app is **signed and notarized by Apple**.
+- The Windows installer is **not code-signed**. Windows SmartScreen may show a warning on first launch.
 
-### First launch of the unsigned preview
+### First launch
 
-Code signing will come with the paid version. Until then, your system asks once:
-
-- **macOS:** open TEKSO; when macOS says it cannot verify the developer, click **Done**. Then open **System Settings → Privacy & Security**, scroll down and click **Open Anyway** next to TEKSO. Confirm once more. From then on it opens normally.
-- **Windows:** when the blue **Windows protected your PC** window appears, click **More info**, then **Run anyway**.
+- **macOS:** open TEKSO as any other app. If macOS says it was downloaded from the internet, click **Open**.
+- **Windows:** the installer is not signed yet (signing is planned for the paid version). When the blue **Windows protected your PC** window appears, click **More info**, then **Run anyway**.
 
 Download only from the **Releases** page of this repository and compare the SHA-256 checksum published with the release.
 
@@ -265,14 +264,13 @@ TEKSO е **наличен в preview**.
 
 - Системни изисквания: Windows 10 или по-нов (64-битов), macOS 12 или по-нов.
 - Контролни суми (SHA-256): публикуват се към всяко издание.
-- Инсталаторите на предварителната версия **не са подписани** със сертификат. Windows SmartScreen и macOS Gatekeeper може да покажат предупреждение при първото отваряне.
+- От версия 0.9.15 приложението за Mac е **подписано и нотаризирано от Apple**.
+- Инсталаторът за Windows **не е подписан** със сертификат. Windows SmartScreen може да покаже предупреждение при първото отваряне.
 
-### Първо отваряне на неподписаната предварителна версия
+### Първо отваряне
 
-Подписът ще дойде с платената версия. Дотогава системата пита веднъж:
-
-- **macOS:** отвори TEKSO; когато macOS каже, че не може да провери разработчика, натисни **Done**. После отвори **System Settings → Privacy & Security**, слез надолу и натисни **Open Anyway** до TEKSO. Потвърди още веднъж. След това се отваря нормално.
-- **Windows:** когато се появи синият прозорец **Windows protected your PC**, натисни **More info**, после **Run anyway**.
+- **macOS:** отвори TEKSO като всяко друго приложение. Ако macOS каже, че е изтеглено от интернет, натисни **Open**.
+- **Windows:** инсталаторът още не е подписан (подписването е планирано за платената версия). Когато се появи синият прозорец **Windows protected your PC**, натисни **More info**, после **Run anyway**.
 
 Теглете само от раздела **Releases** на това хранилище и сравнете контролната сума SHA-256, публикувана към изданието.
 

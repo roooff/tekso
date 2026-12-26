@@ -2,8 +2,11 @@
 
 [Български](bg/faq.md) · [Docs index](README.md)
 
-**Why is the installer unsigned?**
-Code signing certificates cost money. Signing will come with the paid version. Until then your system asks once on first launch. See [Install](install.md#4-first-launch-of-an-unsigned-app) and verify the SHA-256 of your download.
+**Is the app signed?**
+The Mac app is signed and notarized by Apple from version 0.9.15.
+
+**Why is the Windows installer unsigned?**
+Code signing certificates cost money. Signing will come with the paid version. Until then Windows asks once on first launch. See [Install](install.md#4-first-launch) and verify the SHA-256 of your download.
 
 **Does TEKSO update itself?**
 It checks GitHub for a newer version at start, downloads it and installs it only when you click. You can turn the check off. See [Install](install.md#update).
