@@ -62,7 +62,7 @@ Names can be typed or pasted, loaded from an `.xlsx` or `.csv` file, or read fro
 
 ## Spelling and pictures (text)
 
-**Spell check** uses a built-in Bulgarian dictionary and lists unknown words with suggestions; words in Latin letters are skipped. Paste a picture with ⌘V (Ctrl+V on Windows) or drop a picture file on the page, then drag its handles to resize it.
+From 0.9.16 unknown Bulgarian and English words are underlined while you type. Right-click a word for suggestions, to ignore it or to add it to your dictionary; turn the lines off in **Settings**, **Editing**. **Spell check** lists all unknown words in the document. Both use built-in dictionaries on your computer. Paste a picture with ⌘V (Ctrl+V on Windows) or drop a picture file on the page, then drag its handles to resize it.
 
 ## Spreadsheets
 

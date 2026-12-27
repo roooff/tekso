@@ -86,6 +86,7 @@ Connect an AI assistant such as Claude and let it work on your documents through
 - No account.
 - No cloud.
 - No telemetry.
+- Only if you enter a tester code that we gave you, the app also talks to our tester server. See [Privacy](docs/privacy.md).
 - The app asks GitHub whether there is a newer version (no documents or personal data are sent; GitHub sees your IP address). You can turn this off.
 - Files stay on your computer unless you give them to an AI assistant of your choice. They are then processed by that provider under its own terms.
 - Downloading from GitHub is subject to GitHub's terms (for example, your IP address is visible to GitHub). GitHub counts file downloads.
@@ -140,7 +141,7 @@ Bugs and ideas: **Issues** tab. Do not post personal or confidential documents i
 
 ## Security
 
-If you find a vulnerability, do not post it in Issues. Write to security@tekso.app.
+If you find a vulnerability, do not post it in Issues. Write to security@tekso.app. Details: [SECURITY.md](SECURITY.md).
 
 ## License
 
@@ -230,6 +231,7 @@ hello@tekso.app · https://tekso.app
 - Без акаунт.
 - Без облак.
 - Без телеметрия.
+- Само ако въведеш тестерски код, който сме ти дали, приложението говори и с нашия тестерски сървър. Виж [Поверителност](docs/bg/privacy.md).
 - Приложението пита GitHub има ли по-нова версия (не се пращат документи и лични данни; GitHub вижда IP адреса ти). Можеш да го изключиш.
 - Файловете остават на компютъра ти, освен ако сам не ги дадеш на AI асистент по твой избор. Тогава те се обработват от доставчика му по неговите условия.
 - Изтеглянето от GitHub подлежи на условията на GitHub (например IP адресът ти е видим за GitHub). GitHub брои изтеглянията на файловете.
@@ -284,7 +286,7 @@ TEKSO е **наличен в preview**.
 
 ## Сигурност
 
-Откри ли уязвимост, не я публикувай в Issues. Пиши на security@tekso.app.
+Откри ли уязвимост, не я публикувай в Issues. Пиши на security@tekso.app. Подробности (на английски): [SECURITY.md](SECURITY.md).
 
 ## Лиценз
 

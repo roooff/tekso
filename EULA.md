@@ -1,6 +1,6 @@
 # TEKSO End User License Agreement (preview)
 
-Version: preview-4. Effective date: the release date of TEKSO 0.9.7, the first version that contains it. It replaces version preview-3.
+Version: preview-5. Effective date: the release date of TEKSO 0.9.16, the first version that contains it. It replaces version preview-4.
 
 [Български текст](#лицензионно-споразумение-за-краен-потребител-на-tekso-preview) · Which text prevails: section 19.
 
@@ -36,7 +36,7 @@ Version: preview-4. Effective date: the release date of TEKSO 0.9.7, the first v
 
 4.2. **No charge.** Preview versions are free of charge. We will not ask for payment for a preview version, now or later. TEKSO does not ask for payment details.
 
-4.3. **End of the free period.** The "end of the free period" means the date after which we stop publishing new free preview versions. We will announce it at least 60 days in advance. A paid version may be offered before that date, as set out in 4.6. The changes to this section compared with version beta-2 take effect 30 days after the release date of TEKSO 0.9.5. Until then, the free period has no fixed end date and the sentence "A paid version may be offered before that date" does not apply.
+4.3. **End of the free period.** The "end of the free period" means the date after which we stop publishing new free preview versions. We will announce it at least 60 days in advance. A paid version may be offered before that date, as set out in 4.6.
 
 4.4. **Paid versions.** We may later offer paid versions of TEKSO. No price has been set. Any price mentioned on the website or in documentation before the announcement in section 4.6 is an estimate, not an offer and not a promise.
 
@@ -77,17 +77,29 @@ TEKSO contains open-source components. Each is subject to its own license, liste
 
 ## 8. Data, network and privacy
 
-8.1. TEKSO works on your computer, with no account, no cloud and no telemetry. TEKSO does not collect data about how you use it and does not send us your documents or data about you. We receive only what you send us yourself (section 8.6).
+8.1. TEKSO works on your computer, with no account, no cloud and no telemetry. TEKSO does not collect data about how you use it and does not send us your documents. The app sends us data only if you enter a tester code (section 8.7). Otherwise we receive only what you send us yourself (section 8.6).
 
-8.2. **Check for new versions.** While the automatic check is on, which is the default, the app asks GitHub at start for a small file with the number of the latest version. It does not do this on the very first start, so you can turn the check off first. If a newer version exists, the app downloads it in the background from the same releases page and checks it against the TEKSO update signature. It is installed only when you choose **Restart and install**. The request contains no documents, file names, settings, account or identifier. As with any web request, GitHub, and the server it forwards the request to, see your IP address, the time and the name and version of the update component, under GitHub's terms. GitHub counts downloads from the releases page; the counts do not tell us who you are. You can turn the automatic check off on the **Getting started** card or in **Settings → General**. Then TEKSO checks only when you choose **Check for updates** in the menu.
+8.2. **Check for new versions.** While the automatic check is on, which is the default, the app asks GitHub at start for a small file with the number of the latest version. It does not do this on the very first start, so you can turn the check off first. If a newer version exists, the app downloads it in the background from the same releases page and checks it against the TEKSO update signature. It is installed only when you choose **Restart and install**. The request contains no documents, file names, settings, account or identifier. With tester access, section 8.7 applies. As with any web request, GitHub, and the server it forwards the request to, see your IP address, the time and the name and version of the update component, under GitHub's terms. GitHub counts downloads from the releases page; the counts do not tell us who you are. You can turn the automatic check off on the **Getting started** card or in **Settings → General**. Then TEKSO checks only when you choose **Check for updates** in the menu.
 
 8.3. **Links.** When you open a web link from TEKSO, for example the link to this agreement, TEKSO passes it to your web browser.
 
 8.4. **Connection to an AI assistant.** When you allow an AI assistant to work with the open TEKSO window, the assistant's software on your computer connects to TEKSO through a local connection on your own computer (address 127.0.0.1), protected with a key. TEKSO does not open this connection to other computers. What the assistant then does with your content is described in section 9.
 
-8.5. **Data on your computer.** TEKSO keeps working data on your computer, such as recovery copies of unsaved work, version history, settings, drafts of forms the forms you save as your own, and the class lists and attendance records you create. TEKSO does not encrypt this data, and it may contain personal data from your documents. Uninstalling does not necessarily remove it. Protect your device. Where the data is kept and how to delete it is described on the privacy page in the TEKSO documentation (`docs/privacy.md`).
+8.5. **Data on your computer.** TEKSO keeps working data on your computer, such as recovery copies of unsaved work, version history, settings, drafts of forms the forms you save as your own, and the class lists and attendance records you create. With tester access it also keeps the tester key of this device and benchmark results that are waiting to be sent. TEKSO does not encrypt this data, and it may contain personal data from your documents. Uninstalling does not necessarily remove it. Protect your device. Where the data is kept and how to delete it is described on the privacy page in the TEKSO documentation (`docs/privacy.md`).
 
 8.6. **When you contact us.** If you write to us by email or through GitHub, we use your message and contact details only to reply and to support you, and we keep them only as long as needed for that. Messages on GitHub are public and also subject to GitHub's terms. Do not send confidential documents. You have the rights the General Data Protection Regulation (EU) 2016/679 gives you, including access, correction and erasure, and you may complain to a data protection supervisory authority; in Bulgaria this is the Commission for Personal Data Protection.
+
+8.7. **Tester access.** This section applies only if you enter a tester code that we gave you. Without a code, the app sends nothing to the tester server `tester.tekso.app`.
+
+a) When you enter the code, the app sends the code, your platform (Windows or macOS) and the TEKSO version, and receives a key for this device. While the code is active, the app sends the key when you open **Settings**, to check that the code is still valid. When you leave the tester channel, the app tells the server if it can reach it.
+
+b) If your code includes early builds, the check and the download described in section 8.2 go to `tester.tekso.app` instead of GitHub and carry the device key.
+
+c) If your code includes the benchmark, it runs only after you choose **Allow** and start it. It downloads test files from the tester server and uploads the result: timings, the TEKSO version, information about the computer such as processor, memory and operating system, a random installation number in hashed form, and error messages with folder paths removed. It does not contain your documents. We store the result under your tester code. A result that could not be sent stays on your computer and is sent later while you have tester access and the benchmark is allowed. If you choose **No thanks** or leave the tester channel, it is deleted from your computer and is not sent.
+
+d) If your code includes the MSIX test (Windows), a separate script asks before it makes changes and again before it sends its result.
+
+e) The tester server runs on Cloudflare. What is stored, on what legal basis and for how long is described on the privacy page in the TEKSO documentation (`docs/privacy.md`).
 
 ## 9. AI assistants
 
@@ -177,7 +189,7 @@ hello@tekso.app. Security problems: security@tekso.app.
 
 # Лицензионно споразумение за краен потребител на TEKSO (preview)
 
-Версия: preview-4. В сила от датата на издаване на TEKSO 0.9.7, първата версия, която го съдържа. Заменя версия preview-3.
+Версия: preview-5. В сила от датата на издаване на TEKSO 0.9.16, първата версия, която го съдържа. Заменя версия preview-4.
 
 [English text](#tekso-end-user-license-agreement-preview) · Кой текст надделява: т. 19.
 
@@ -213,7 +225,7 @@ hello@tekso.app. Security problems: security@tekso.app.
 
 4.2. **Безплатно.** Preview версиите са безплатни. Няма да искаме плащане за preview версия нито сега, нито по-късно. TEKSO не иска данни за плащане.
 
-4.3. **Край на безплатния период.** „Край на безплатния период“ е датата, след която спираме да издаваме нови безплатни preview версии. Ще я обявим най-малко 60 дни предварително. Платена версия може да се предлага и преди тази дата, по реда на т. 4.6. Промените в тази точка спрямо версия beta-2 влизат в сила 30 дни след датата на издаване на TEKSO 0.9.5. Дотогава безплатният период няма определена крайна дата и изречението „Платена версия може да се предлага и преди тази дата“ не се прилага.
+4.3. **Край на безплатния период.** „Край на безплатния период“ е датата, след която спираме да издаваме нови безплатни preview версии. Ще я обявим най-малко 60 дни предварително. Платена версия може да се предлага и преди тази дата, по реда на т. 4.6.
 
 4.4. **Платени версии.** По-късно може да предложим платени версии на TEKSO. Цена не е определена. Цена, спомената на сайта или в документацията преди обявяването по т. 4.6, е ориентир, а не предложение и не обещание.
 
@@ -254,17 +266,29 @@ TEKSO съдържа компоненти с отворен код. Всеки �
 
 ## 8. Данни, мрежа и поверителност
 
-8.1. TEKSO работи на твоя компютър, без акаунт, без облак и без телеметрия. TEKSO не събира данни как го ползваш и не ни изпраща документите ти или данни за теб. Получаваме само това, което ти сам ни изпратиш (т. 8.6).
+8.1. TEKSO работи на твоя компютър, без акаунт, без облак и без телеметрия. TEKSO не събира данни как го ползваш и не ни изпраща документите ти. Приложението ни изпраща данни само ако въведеш тестерски код (т. 8.7). Иначе получаваме само това, което ти сам ни изпратиш (т. 8.6).
 
-8.2. **Проверка за нова версия.** Докато автоматичната проверка е включена, а тя е включена по подразбиране, приложението при стартиране пита GitHub за малък файл с номера на последната версия. При първото стартиране не го прави, за да можеш първо да изключиш проверката. Ако има по-нова версия, приложението я сваля във фонов режим от същата страница с изданията и я проверява с подписа за обновяване на TEKSO. Инсталира се само когато избереш **Рестартирай и инсталирай**. Заявката не съдържа документи, имена на файлове, настройки, акаунт или идентификатор. Както при всяка заявка към сайт, GitHub и сървърът, към който той препраща заявката, виждат IP адреса ти, часа и името и версията на частта за обновяване, по условията на GitHub. GitHub брои изтеглянията от страницата с изданията; от броя не разбираме кой си. Автоматичната проверка се изключва от картата **Първи стъпки** или от **Настройки → Общи**. Тогава TEKSO проверява само когато избереш **Провери за нова версия** от менюто.
+8.2. **Проверка за нова версия.** Докато автоматичната проверка е включена, а тя е включена по подразбиране, приложението при стартиране пита GitHub за малък файл с номера на последната версия. При първото стартиране не го прави, за да можеш първо да изключиш проверката. Ако има по-нова версия, приложението я сваля във фонов режим от същата страница с изданията и я проверява с подписа за обновяване на TEKSO. Инсталира се само когато избереш **Рестартирай и инсталирай**. Заявката не съдържа документи, имена на файлове, настройки, акаунт или идентификатор. При тестерски достъп важи т. 8.7. Както при всяка заявка към сайт, GitHub и сървърът, към който той препраща заявката, виждат IP адреса ти, часа и името и версията на частта за обновяване, по условията на GitHub. GitHub брои изтеглянията от страницата с изданията; от броя не разбираме кой си. Автоматичната проверка се изключва от картата **Първи стъпки** или от **Настройки → Общи**. Тогава TEKSO проверява само когато избереш **Провери за нова версия** от менюто.
 
 8.3. **Връзки.** Когато отвориш уеб връзка от TEKSO, например връзката към това споразумение, TEKSO я подава на браузъра ти.
 
 8.4. **Връзка с AI асистент.** Когато разрешиш на AI асистент да работи с отворения прозорец на TEKSO, програмата на асистента на твоя компютър се свързва с TEKSO чрез локална връзка на собствения ти компютър (адрес 127.0.0.1), защитена с ключ. TEKSO не отваря тази връзка към други компютри. Какво прави асистентът после със съдържанието ти, е описано в т. 9.
 
-8.5. **Данни на компютъра ти.** TEKSO пази работни данни на компютъра ти, например копия за възстановяване на незаписана работа, история на версиите, настройки, чернови на бланки бланките, които запишеш като свои, и списъците на класове и отсъствията, които създадеш. TEKSO не криптира тези данни, а в тях може да има лични данни от документите ти. Деинсталирането не ги маха непременно. Пази устройството си. Къде се пазят данните и как се трият е описано на страницата за поверителност в документацията на TEKSO (`docs/bg/privacy.md`).
+8.5. **Данни на компютъра ти.** TEKSO пази работни данни на компютъра ти, например копия за възстановяване на незаписана работа, история на версиите, настройки, чернови на бланки бланките, които запишеш като свои, и списъците на класове и отсъствията, които създадеш. При тестерски достъп пази и тестерския ключ на това устройство и резултатите от бенчмарка, които чакат изпращане. TEKSO не криптира тези данни, а в тях може да има лични данни от документите ти. Деинсталирането не ги маха непременно. Пази устройството си. Къде се пазят данните и как се трият е описано на страницата за поверителност в документацията на TEKSO (`docs/bg/privacy.md`).
 
 8.6. **Когато ни пишеш.** Ако ни пишеш по имейл или през GitHub, ползваме съобщението и данните ти за връзка само за да ти отговорим и да ти помогнем и ги пазим само докато е нужно за това. Съобщенията в GitHub са публични и подлежат и на условията на GitHub. Не изпращай поверителни документи. Имаш правата по Общия регламент относно защитата на данните (ЕС) 2016/679, включително достъп, поправка и изтриване, и можеш да подадеш жалба до надзорен орган за защита на данните; в България това е Комисията за защита на личните данни.
+
+8.7. **Тестерски достъп.** Тази точка се прилага само ако въведеш тестерски код, който сме ти дали. Без код приложението не изпраща нищо към тестерския сървър `tester.tekso.app`.
+
+а) Когато въведеш кода, приложението изпраща кода, платформата (Windows или macOS) и версията на TEKSO и получава ключ за това устройство. Докато кодът е активен, приложението изпраща ключа, когато отвориш **Настройки**, за да провери дали кодът още важи. Когато напуснеш тестерския канал, приложението уведомява сървъра, ако има връзка с него.
+
+б) Ако кодът ти включва ранни версии, проверката и свалянето по т. 8.2 отиват към `tester.tekso.app` вместо към GitHub и носят ключа на устройството.
+
+в) Ако кодът ти включва бенчмарка, той тръгва само след като избереш **Разрешавам** и го пуснеш. Сваля тестови файлове от тестерския сървър и качва резултата: измерени времена, версията на TEKSO, сведения за компютъра като процесор, памет и операционна система, случаен номер на инсталацията в хеширан вид и съобщения за грешки с махнати пътища до папки. Документите ти не са в него. Пазим резултата под твоя тестерски код. Резултат, който не е могъл да се изпрати, остава на компютъра ти и се изпраща по-късно, докато имаш тестерски достъп и бенчмаркът е разрешен. Ако избереш **Не, благодаря** или напуснеш тестерския канал, той се изтрива от компютъра ти и не се изпраща.
+
+г) Ако кодът ти включва пробата на MSIX (Windows), отделен скрипт пита, преди да направи промени, и пак, преди да изпрати резултата.
+
+д) Тестерският сървър работи на Cloudflare. Какво се пази, на какво правно основание и колко дълго е описано на страницата за поверителност в документацията на TEKSO (`docs/bg/privacy.md`).
 
 ## 9. AI асистенти
 
